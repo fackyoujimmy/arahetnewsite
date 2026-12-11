@@ -102,3 +102,20 @@ content:
           - { name: ru, label: Русский, type: text }
           - { name: hy, label: Հայերեն, type: text }
           - { name: en, label: English, type: text }
+
+  - name: settings
+    label: Настройки — коды аналитики
+    type: file
+    path: content/settings.json
+    format: json
+    fields:
+      - name: tracking
+        label: Коды аналитики
+        type: object
+        fields:
+          - { name: gtm, label: "Google Tag Manager ID (GTM-XXXXXXX)", type: string }
+          - { name: ga4, label: "Google Analytics 4 ID (G-XXXXXXXXXX), если без GTM", type: string }
+          - { name: ym, label: "Яндекс Метрика — номер счётчика", type: string }
+          - { name: fbp, label: "Meta Pixel ID", type: string }
+          - { name: clarity, label: "Microsoft Clarity — Project ID", type: string }
+          - { name: sentry, label: "Sentry — ключ Loader Script (из ссылки js.sentry-cdn.com/КЛЮЧ.min.js)", type: string }
