@@ -113,7 +113,7 @@ content:
         label: Коды аналитики
         type: object
         fields:
-          - { name: gtm, label: "Google Tag Manager ID (GTM-XXXXXXX)", type: string }
+          - { name: gtm, label: "Google Tag Manager ID (GTM-XXXXXXX, несколько через запятую)", type: string }
           - { name: ga4, label: "Google Analytics 4 ID (G-XXXXXXXXXX), если без GTM", type: string }
           - { name: ym, label: "Яндекс Метрика — номер счётчика", type: string }
           - { name: fbp, label: "Meta Pixel ID", type: string }
