@@ -1,0 +1,104 @@
+media:
+  input: img
+  output: img
+
+content:
+  - name: catalog
+    label: Каталог товаров
+    type: file
+    path: content/catalog.json
+    format: json
+    fields:
+      - name: products
+        label: Товары
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Название, type: string, required: true }
+          - { name: id, label: "ID (латиница, без пробелов; не менять у существующих)", type: string, required: true }
+          - name: cat
+            label: Раздел
+            type: select
+            options:
+              values:
+                - { value: coffee, label: Кофе }
+                - { value: auto, label: Автоматические кофемашины }
+                - { value: machines, label: "Кофемашины (рожковые / профессиональные)" }
+                - { value: super, label: Суперавтоматы }
+                - { value: vending, label: Вендинговые автоматы }
+                - { value: acc, label: Аксессуары }
+          - { name: brand, label: Бренд, type: string }
+          - { name: type, label: Тип, type: string }
+          - { name: price, label: "Цена, ֏ (пусто = «Цена по запросу»)", type: number }
+          - { name: unit, label: "Единица (кг, упаковка…)", type: string }
+          - { name: img, label: Фото, type: image }
+          - { name: specs, label: "Характеристики (строки вида «Название: значение»)", type: string, list: true }
+          - { name: milk, label: "Молочные напитки (yes / no)", type: string }
+          - { name: milkNote, label: Примечание о молоке, type: string }
+          - { name: cupsMin, label: "Чашек в день, от", type: number }
+          - { name: cupsMax, label: "Чашек в день, до", type: number }
+          - { name: service, label: "Обслуживание (тех. поле)", type: string }
+          - { name: card, label: "Оплата картой (yes / no / module / check)", type: string }
+          - { name: cash, label: "Оплата наличными (yes / no / module / check)", type: string }
+          - { name: snack, label: Снеки, type: boolean }
+          - { name: ai, label: "Аксессуар: для чего", type: string }
+          - { name: fb, label: "Аксессуар: бренд машины", type: string }
+          - { name: fits, label: "Аксессуар: подходит к разделам", type: string, list: true }
+          - { name: pu, label: "Назначение (тех. поле)", type: string, list: true }
+      - name: banners
+        label: Баннеры «Предложения»
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Заголовок, type: string }
+          - { name: text, label: Текст, type: text }
+          - { name: cta, label: Текст кнопки, type: string }
+          - { name: img, label: Фото, type: image }
+          - { name: id, label: ID, type: string }
+          - { name: cat, label: "Категория (тех. поле)", type: string }
+          - { name: brand, label: Бренд, type: string }
+      - name: purposes
+        label: Где ставим (типы объектов)
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Название, type: string }
+          - { name: text, label: Текст, type: text }
+          - { name: img, label: Фото, type: image }
+          - { name: id, label: ID, type: string }
+      - name: clients
+        label: Клиенты
+        type: string
+        list: true
+
+  - name: texts-short
+    label: Тексты сайта — заголовки и кнопки
+    type: file
+    path: content/texts-short.json
+    format: json
+    fields:
+      - name: items
+        label: Тексты
+        type: object
+        list: true
+        fields:
+          - { name: orig, label: "Исходный текст (ключ, не менять)", type: string, readonly: true }
+          - { name: ru, label: Русский, type: string }
+          - { name: hy, label: Հայերեն, type: string }
+          - { name: en, label: English, type: string }
+
+  - name: texts-long
+    label: Тексты сайта — абзацы и описания
+    type: file
+    path: content/texts-long.json
+    format: json
+    fields:
+      - name: items
+        label: Тексты
+        type: object
+        list: true
+        fields:
+          - { name: orig, label: "Исходный текст (ключ, не менять)", type: text, readonly: true }
+          - { name: ru, label: Русский, type: text }
+          - { name: hy, label: Հայերեն, type: text }
+          - { name: en, label: English, type: text }

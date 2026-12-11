@@ -1,0 +1,4136 @@
+{
+ "products": [
+  {
+   "id": "c-tusker",
+   "cat": "coffee",
+   "brand": "Arahet",
+   "name": "Arahet Tusker",
+   "type": "Зерно",
+   "specs": [
+    "Состав: купаж 80/20",
+    "Производитель: Arahet National Coffee Company",
+    "Вес упаковки: Уточнить"
+   ],
+   "price": 9500,
+   "unit": "кг",
+   "img": "",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel",
+    "hospital",
+    "gas"
+   ]
+  },
+  {
+   "id": "c-ivory",
+   "cat": "coffee",
+   "brand": "Arahet",
+   "name": "Arahet Ivory",
+   "type": "Зерно",
+   "specs": [
+    "Состав: 100% арабика",
+    "Производитель: Arahet National Coffee Company",
+    "Вес упаковки: Уточнить"
+   ],
+   "price": 10000,
+   "unit": "кг",
+   "img": "",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel",
+    "hospital"
+   ]
+  },
+  {
+   "id": "c-pellini-assoluto",
+   "cat": "coffee",
+   "brand": "Pellini",
+   "name": "Pellini Assoluto",
+   "type": "Зерно",
+   "specs": [
+    "Состав: 100% арабика",
+    "Крепость: 2 из 3",
+    "Долгая барабанная обжарка, мягкий вкус с лёгкой фруктовой ноткой",
+    "Формат: кофе в зёрнах, 1 кг"
+   ],
+   "price": 14000,
+   "unit": "кг",
+   "img": "img/c-pellini-assoluto.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "c-milano-black",
+   "cat": "coffee",
+   "brand": "Caffè Milano",
+   "name": "Caffè Milano Miscela Black",
+   "type": "Зерно",
+   "specs": [
+    "Состав: 40% арабика, 60% робуста",
+    "Обжарка: средняя",
+    "Вкус: сливочный, бархатистое тело, долгое послевкусие",
+    "Формат: кофе в зёрнах, 1 кг"
+   ],
+   "price": 10500,
+   "unit": "кг",
+   "img": "img/c-milano-black.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hospital",
+    "gas"
+   ]
+  },
+  {
+   "id": "c-milano-gold",
+   "cat": "coffee",
+   "brand": "Caffè Milano",
+   "name": "Caffè Milano Gold",
+   "type": "Зерно",
+   "specs": [
+    "Состав: 70% арабика, 30% робуста",
+    "Обжарка: средняя",
+    "Вкус: тонкий аромат, плотный, сладко-сливочный",
+    "Формат: кофе в зёрнах, 1 кг"
+   ],
+   "price": 12000,
+   "unit": "кг",
+   "img": "img/c-milano-gold.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel",
+    "hospital",
+    "gas"
+   ]
+  },
+  {
+   "id": "c-milano-silver",
+   "cat": "coffee",
+   "brand": "Caffè Milano",
+   "name": "Caffè Milano Silver Label",
+   "type": "Зерно",
+   "specs": [
+    "Состав: 100% арабика (Бразилия, Гватемала, Индия, Мексика)",
+    "Формат: кофе в зёрнах"
+   ],
+   "price": null,
+   "unit": "Уточнить",
+   "img": "img/c-milano-silver.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "c-kimbo-extra",
+   "cat": "coffee",
+   "brand": "Kimbo",
+   "name": "Kimbo Extra Cream",
+   "type": "Зерно",
+   "specs": [
+    "Состав: 40% арабика, 60% робуста",
+    "Крепость: 3 из 3",
+    "Вкус: насыщенный аромат, сбалансированное тело, плотная крема",
+    "Формат: кофе в зёрнах, 1 кг"
+   ],
+   "price": 12000,
+   "unit": "кг",
+   "img": "img/c-kimbo-extra.webp",
+   "pu": [
+    "cafe",
+    "hotel",
+    "office",
+    "gas"
+   ]
+  },
+  {
+   "id": "c-kimbo-gourmet",
+   "cat": "coffee",
+   "brand": "Kimbo",
+   "name": "Kimbo Gran Gourmet",
+   "type": "Зерно",
+   "specs": [
+    "Состав: 90% арабика, 10% робуста",
+    "Крепость: 2 из 3",
+    "Органические зёрна, цветочный аромат с ноткой миндаля",
+    "Формат: кофе в зёрнах, 1 кг"
+   ],
+   "price": 13500,
+   "unit": "кг",
+   "img": "img/c-kimbo-gourmet.webp",
+   "pu": [
+    "cafe",
+    "hotel",
+    "office"
+   ]
+  },
+  {
+   "id": "c-kimbo-top",
+   "cat": "coffee",
+   "brand": "Kimbo",
+   "name": "Kimbo Top Flavour",
+   "type": "Зерно",
+   "specs": [
+    "Состав: 100% арабика",
+    "Формат: кофе в зёрнах"
+   ],
+   "price": null,
+   "unit": "Уточнить",
+   "img": "img/c-kimbo-top.webp",
+   "pu": [
+    "cafe",
+    "hotel",
+    "office"
+   ]
+  },
+  {
+   "id": "c-kimbo-bio",
+   "cat": "coffee",
+   "brand": "Kimbo",
+   "name": "Kimbo Aroma Bio",
+   "type": "Зерно",
+   "specs": [
+    "Состав: 90% арабика, 10% робуста",
+    "Органический, Fairtrade"
+   ],
+   "price": null,
+   "unit": "Уточнить",
+   "img": "img/c-kimbo-bio.webp",
+   "pu": [
+    "cafe",
+    "hotel",
+    "office"
+   ]
+  },
+  {
+   "id": "c-kimbo-caps",
+   "cat": "coffee",
+   "brand": "Kimbo",
+   "name": "Kimbo Intenso, капсулы",
+   "type": "Капсулы",
+   "specs": [
+    "Состав: 80% арабика, 20% робуста",
+    "Совместимость: Lavazza A Modo Mio"
+   ],
+   "price": null,
+   "unit": "Уточнить",
+   "img": "img/c-kimbo-caps.webp",
+   "pu": [
+    "office",
+    "hotel"
+   ]
+  },
+  {
+   "id": "c-najjar-classic",
+   "cat": "coffee",
+   "brand": "Café Najjar",
+   "name": "Najjar Classic",
+   "type": "Уточнить",
+   "specs": [
+    "Ливанский кофе",
+    "Состав: Уточнить"
+   ],
+   "price": null,
+   "unit": "Уточнить",
+   "img": "img/c-najjar-classic.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "c-najjar-card",
+   "cat": "coffee",
+   "brand": "Café Najjar",
+   "name": "Najjar Cardamom",
+   "type": "Уточнить",
+   "specs": [
+    "Ливанский кофе с кардамоном",
+    "Состав: Уточнить"
+   ],
+   "price": null,
+   "unit": "Уточнить",
+   "img": "img/c-najjar-card.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "c-najjar-caps",
+   "cat": "coffee",
+   "brand": "Café Najjar",
+   "name": "Najjar Raqwa, капсулы",
+   "type": "Капсулы",
+   "specs": [
+    "Для машины Najjar Raqwa",
+    "Состав: Уточнить"
+   ],
+   "price": null,
+   "unit": "Уточнить",
+   "img": "img/c-najjar-caps.webp",
+   "pu": [
+    "office",
+    "hotel"
+   ]
+  },
+  {
+   "id": "c-pellini-virtuosa",
+   "cat": "coffee",
+   "brand": "Pellini",
+   "name": "Pellini Virtuosa",
+   "type": "Зерно",
+   "specs": [
+    "Кофе в зёрнах",
+    "Цена за 1 кг"
+   ],
+   "price": 13000,
+   "unit": "кг",
+   "img": "img/c-pellini-virtuosa.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "c-pellini-intrepida",
+   "cat": "coffee",
+   "brand": "Pellini",
+   "name": "Pellini Intrepida",
+   "type": "Зерно",
+   "specs": [
+    "Кофе в зёрнах",
+    "Цена за 1 кг"
+   ],
+   "price": 12500,
+   "unit": "кг",
+   "img": "img/c-pellini-intrepida.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "c-pellini-crema",
+   "cat": "coffee",
+   "brand": "Pellini",
+   "name": "Pellini Crema Classica",
+   "type": "Зерно",
+   "specs": [
+    "Кофе в зёрнах",
+    "Цена за 1 кг"
+   ],
+   "price": 11500,
+   "unit": "кг",
+   "img": "",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "c-jumbo",
+   "cat": "coffee",
+   "brand": "Arahet",
+   "name": "Arahet Jumbo",
+   "type": "Зерно",
+   "specs": [
+    "Кофе в зёрнах",
+    "Цена за 1 кг"
+   ],
+   "price": 9000,
+   "unit": "кг",
+   "img": "",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "c-toppellini-nobile",
+   "cat": "coffee",
+   "brand": "Pellini",
+   "name": "Top Pellini Nobile, банка",
+   "type": "Молотый",
+   "specs": [
+    "Кофе в банке",
+    "Линия Top Pellini"
+   ],
+   "price": null,
+   "unit": "упаковка",
+   "img": "img/c-toppellini-nobile.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "c-pellini-top-caps",
+   "cat": "coffee",
+   "brand": "Pellini",
+   "name": "Pellini TOP, капсулы",
+   "type": "Капсулы",
+   "specs": [
+    "Состав: 100% арабика",
+    "10 капсул в упаковке",
+    "Совместимость: Nespresso"
+   ],
+   "price": null,
+   "unit": "упаковка",
+   "img": "img/c-pellini-top-caps.webp",
+   "pu": [
+    "office",
+    "hotel"
+   ]
+  },
+  {
+   "id": "c-pellini-cremoso",
+   "cat": "coffee",
+   "brand": "Pellini",
+   "name": "Pellini Cremoso, капсулы",
+   "type": "Капсулы",
+   "specs": [
+    "Мягкий вкус с пряной ноткой",
+    "10 капсул в упаковке",
+    "Совместимость: Nespresso"
+   ],
+   "price": null,
+   "unit": "упаковка",
+   "img": "img/c-pellini-cremoso.webp",
+   "pu": [
+    "office",
+    "hotel"
+   ]
+  },
+  {
+   "id": "c-pellini-granaroma",
+   "cat": "coffee",
+   "brand": "Pellini",
+   "name": "Pellini Gran Aroma, капсулы",
+   "type": "Капсулы",
+   "specs": [
+    "Насыщенный аромат",
+    "10 капсул в упаковке",
+    "Совместимость: Nespresso"
+   ],
+   "price": null,
+   "unit": "упаковка",
+   "img": "img/c-pellini-granaroma.webp",
+   "pu": [
+    "office",
+    "hotel"
+   ]
+  },
+  {
+   "id": "c-pellini-vellutato",
+   "cat": "coffee",
+   "brand": "Pellini",
+   "name": "Pellini Espresso Gusto Bar n°1 Vellutato",
+   "type": "Молотый",
+   "specs": [
+    "Мягкий, благородный вкус",
+    "Помол для эспрессо-машины"
+   ],
+   "price": null,
+   "unit": "упаковка",
+   "img": "img/c-pellini-vellutato.webp",
+   "pu": [
+    "office",
+    "cafe"
+   ]
+  },
+  {
+   "id": "c-pellini-tradizionale",
+   "cat": "coffee",
+   "brand": "Pellini",
+   "name": "Pellini Espresso Superiore n°42 Tradizionale",
+   "type": "Молотый",
+   "specs": [
+    "Классический насыщенный вкус",
+    "Помол для гейзерной кофеварки (мока)"
+   ],
+   "price": null,
+   "unit": "упаковка",
+   "img": "",
+   "pu": [
+    "office"
+   ]
+  },
+  {
+   "id": "c-kimbo-intenso",
+   "cat": "coffee",
+   "brand": "Kimbo",
+   "name": "Kimbo Intenso, молотый",
+   "type": "Молотый",
+   "specs": [
+    "Молотый кофе, 250 г",
+    "Крепкий вкус"
+   ],
+   "price": null,
+   "unit": "упаковка",
+   "img": "",
+   "pu": [
+    "office"
+   ]
+  },
+  {
+   "id": "c-kimbo-napoli",
+   "cat": "coffee",
+   "brand": "Kimbo",
+   "name": "Kimbo Espresso Napoli, молотый",
+   "type": "Молотый",
+   "specs": [
+    "Молотый кофе, 250 г",
+    "Тёмная обжарка, неаполитанский вкус"
+   ],
+   "price": null,
+   "unit": "упаковка",
+   "img": "img/c-kimbo-napoli.webp",
+   "pu": [
+    "office"
+   ]
+  },
+  {
+   "id": "c-kimbo-classico",
+   "cat": "coffee",
+   "brand": "Kimbo",
+   "name": "Kimbo Classico, молотый",
+   "type": "Молотый",
+   "specs": [
+    "Молотый кофе, 250 г",
+    "Мягкий сбалансированный вкус"
+   ],
+   "price": null,
+   "unit": "упаковка",
+   "img": "",
+   "pu": [
+    "office"
+   ]
+  },
+  {
+   "id": "c-kimbo-decaf",
+   "cat": "coffee",
+   "brand": "Kimbo",
+   "name": "Kimbo Decaf, банка",
+   "type": "Молотый",
+   "specs": [
+    "Без кофеина",
+    "Молотый кофе в банке"
+   ],
+   "price": null,
+   "unit": "упаковка",
+   "img": "",
+   "pu": [
+    "office",
+    "hospital"
+   ]
+  },
+  {
+   "id": "c-milano-gold-tin",
+   "cat": "coffee",
+   "brand": "Caffè Milano",
+   "name": "Caffè Milano Gold, банка",
+   "type": "Молотый",
+   "specs": [
+    "Молотый кофе в банке",
+    "Тот же купаж, что Gold в зёрнах"
+   ],
+   "price": null,
+   "unit": "упаковка",
+   "img": "",
+   "pu": [
+    "office",
+    "hotel"
+   ]
+  },
+  {
+   "id": "c-milano-platinum",
+   "cat": "coffee",
+   "brand": "Caffè Milano",
+   "name": "Caffè Milano Platinum, банка",
+   "type": "Молотый",
+   "specs": [
+    "Молотый кофе в банке"
+   ],
+   "price": null,
+   "unit": "упаковка",
+   "img": "",
+   "pu": [
+    "office",
+    "hotel"
+   ]
+  },
+  {
+   "id": "c-cho",
+   "cat": "coffee",
+   "brand": "Cho",
+   "name": "Cho, горячий шоколад",
+   "type": "Горячий шоколад",
+   "specs": [
+    "Растворимый горячий шоколад в банке",
+    "Для вендинговых автоматов и дома"
+   ],
+   "price": null,
+   "unit": "упаковка",
+   "img": "",
+   "pu": [
+    "office",
+    "gas",
+    "hospital"
+   ]
+  },
+  {
+   "id": "m-royal",
+   "cat": "auto",
+   "brand": "Saeco",
+   "name": "Saeco Royal",
+   "type": "Автоматическая кофемашина",
+   "specs": [
+    "Версии: OTC, Plus и Black",
+    "Сенсорный интерфейс с фото напитков",
+    "Сегмент: офисы (OCS)"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "молочные напитки в версии Royal OTC",
+   "service": "both",
+   "cupsMin": 15,
+   "cupsMax": 60,
+   "card": "check",
+   "cash": "check",
+   "img": "img/m-royal.webp",
+   "pu": [
+    "office",
+    "hotel"
+   ]
+  },
+  {
+   "id": "m-lirika",
+   "cat": "auto",
+   "brand": "Saeco",
+   "name": "Saeco Lirika",
+   "type": "Автоматическая кофемашина",
+   "specs": [
+    "Большие резервуары для воды и кофе",
+    "Версии: Lirika, Lirika Plus, Lirika OTC",
+    "Производитель: Evoca Group"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "капучино одним нажатием в версии Lirika OTC",
+   "service": "both",
+   "cupsMin": 15,
+   "cupsMax": 60,
+   "card": "check",
+   "cash": "check",
+   "img": "img/m-lirika.webp",
+   "pu": [
+    "office",
+    "hotel"
+   ]
+  },
+  {
+   "id": "m-phedra",
+   "cat": "auto",
+   "brand": "Saeco",
+   "name": "Saeco Phedra EVO",
+   "type": "Автоматическая кофемашина",
+   "specs": [
+    "Версии: Cappuccino, Espresso, TTT",
+    "Большой цветной дисплей",
+    "Сенсорные кнопки с подсветкой",
+    "Отдельный выход горячей воды"
+   ],
+   "price": null,
+   "milk": "check",
+   "milkNote": "зависит от версии — уточнить",
+   "service": "both",
+   "cupsMin": 30,
+   "cupsMax": 100,
+   "card": "check",
+   "cash": "check",
+   "img": "img/m-phedra.webp",
+   "pu": [
+    "office",
+    "hotel"
+   ]
+  },
+  {
+   "id": "m-magic",
+   "cat": "auto",
+   "brand": "Saeco",
+   "name": "Saeco Magic",
+   "type": "Автоматическая кофемашина",
+   "specs": [
+    "Версии: M2, M2+, M1, B2, B2+ и B1",
+    "Кофейная группа: 8,5–15 г",
+    "Цветной сенсорный экран 7″",
+    "Подключение к водопроводу: версии M2+ и B2+"
+   ],
+   "price": null,
+   "milk": "check",
+   "milkNote": "зависит от версии — уточнить",
+   "service": "both",
+   "cupsMin": 30,
+   "cupsMax": 100,
+   "card": "check",
+   "cash": "check",
+   "img": "img/m-magic.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "m-aulika",
+   "cat": "auto",
+   "brand": "Saeco",
+   "name": "Saeco Aulika EVO",
+   "type": "Автоматическая кофемашина",
+   "specs": [
+    "Современный дизайн для общих зон",
+    "Производитель: Evoca Group",
+    "Производительность: Уточнить"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "молочные напитки в версии Top",
+   "service": "both",
+   "cupsMin": 40,
+   "cupsMax": 150,
+   "card": "check",
+   "cash": "check",
+   "img": "img/m-aulika.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "m-brillante",
+   "cat": "auto",
+   "brand": "Gaggia",
+   "name": "Gaggia La Brillante",
+   "type": "Автоматическая кофемашина",
+   "specs": [
+    "Полностью автоматическая",
+    "Компактный корпус",
+    "Производитель: Evoca Group"
+   ],
+   "price": null,
+   "milk": "check",
+   "milkNote": "уточнить",
+   "service": "both",
+   "cupsMin": 40,
+   "cupsMax": 150,
+   "card": "check",
+   "cash": "check",
+   "img": "img/m-brillante.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "m-flexy",
+   "cat": "auto",
+   "brand": "Evoca",
+   "name": "Evoca Flexy",
+   "type": "Капсульная кофемашина",
+   "specs": [
+    "Ширина 12 см",
+    "Автоматическая или ручная дозировка",
+    "Капсулы: Уточнить"
+   ],
+   "price": null,
+   "milk": "check",
+   "milkNote": "уточнить",
+   "service": "both",
+   "cupsMin": 1,
+   "cupsMax": 25,
+   "card": "no",
+   "cash": "no",
+   "img": "img/m-flexy.webp",
+   "pu": [
+    "office",
+    "hotel"
+   ]
+  },
+  {
+   "id": "m-jolly",
+   "cat": "auto",
+   "brand": "Evoca",
+   "name": "Evoca Jolly",
+   "type": "Капсульная кофемашина",
+   "specs": [
+    "Сенсорная ёмкостная клавиатура",
+    "Совместима с разными типами капсул"
+   ],
+   "price": null,
+   "milk": "check",
+   "milkNote": "уточнить",
+   "service": "both",
+   "cupsMin": 1,
+   "cupsMax": 25,
+   "card": "no",
+   "cash": "no",
+   "img": "img/m-jolly.webp",
+   "pu": [
+    "office",
+    "hotel"
+   ]
+  },
+  {
+   "id": "m-smarty",
+   "cat": "auto",
+   "brand": "Evoca",
+   "name": "SGL Smarty",
+   "type": "Капсульная кофемашина",
+   "specs": [
+    "Капсулы: Nespresso, Espresso Point, Lavazza Blue",
+    "Caffitaly — по запросу"
+   ],
+   "price": null,
+   "milk": "check",
+   "milkNote": "уточнить",
+   "service": "both",
+   "cupsMin": 1,
+   "cupsMax": 30,
+   "card": "no",
+   "cash": "no",
+   "img": "img/m-smarty.webp",
+   "pu": [
+    "office",
+    "hotel"
+   ]
+  },
+  {
+   "id": "m-raqwa",
+   "cat": "auto",
+   "brand": "Café Najjar",
+   "name": "Najjar Raqwa",
+   "type": "Автоматическая кофемашина",
+   "specs": [
+    "Автоматическое приготовление ливанского кофе",
+    "Несколько чашек одним нажатием",
+    "Автоконтроль температуры кипения"
+   ],
+   "price": null,
+   "milk": "no",
+   "milkNote": "",
+   "service": "both",
+   "cupsMin": 5,
+   "cupsMax": 60,
+   "card": "no",
+   "cash": "no",
+   "img": "img/m-raqwa.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "m-stilo",
+   "cat": "auto",
+   "brand": "Magister",
+   "name": "Magister Stilo Automatic",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "1, 2, 3 или 4 группы (ES60, ES70, ES100)",
+    "Объёмное дозирование 0–3000 см³",
+    "Нужен бариста"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "молоко взбивает бариста паровой трубкой",
+   "service": "staff",
+   "cupsMin": 80,
+   "cupsMax": 500,
+   "card": "no",
+   "cash": "no",
+   "img": "img/m-stilo.webp",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "m-eeg",
+   "cat": "auto",
+   "brand": "Magister",
+   "name": "Magister EEG Automatic",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Внешние группы",
+    "Сенсорные кнопки дозирования 0–3000 мл",
+    "Нужен бариста"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "молоко взбивает бариста",
+   "service": "staff",
+   "cupsMin": 80,
+   "cupsMax": 500,
+   "card": "no",
+   "cash": "no",
+   "img": "img/m-eeg.webp",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "m-stella",
+   "cat": "auto",
+   "brand": "Magister",
+   "name": "Magister Stella Dual",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Рычажная группа",
+    "Бак для воды 3 л",
+    "Двойной манометр"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "молоко взбивает бариста",
+   "service": "staff",
+   "cupsMin": 20,
+   "cupsMax": 150,
+   "card": "no",
+   "cash": "no",
+   "img": "img/m-stella.webp",
+   "pu": [
+    "cafe"
+   ]
+  },
+  {
+   "id": "m-decisa",
+   "cat": "auto",
+   "brand": "Evoca",
+   "name": "La Decisa",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Эргономика для бариста",
+    "Производитель: Evoca Group",
+    "Количество групп: Уточнить"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "молоко взбивает бариста",
+   "service": "staff",
+   "cupsMin": 80,
+   "cupsMax": 400,
+   "card": "no",
+   "cash": "no",
+   "img": "img/m-decisa.webp",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "s-luce",
+   "cat": "vending",
+   "brand": "Rhea",
+   "name": "Rhea Luce zero.touch",
+   "type": "Кофейный автомат",
+   "specs": [
+    "Сенсорный экран 22\"",
+    "Версии: V+, espresso, instant",
+    "Производительность: Уточнить"
+   ],
+   "price": null,
+   "milk": "check",
+   "milkNote": "зависит от версии",
+   "service": "both",
+   "cupsMin": 60,
+   "cupsMax": 250,
+   "card": "check",
+   "cash": "check",
+   "img": "img/s-luce.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "hospital",
+    "gas",
+    "cafe"
+   ]
+  },
+  {
+   "id": "s-luce-milk",
+   "cat": "vending",
+   "brand": "Rhea",
+   "name": "Rhea Luce zero.touch V+ milk",
+   "type": "Кофейный автомат",
+   "specs": [
+    "Индукционный нагрев Varitherm",
+    "Версия со свежим молоком",
+    "Производительность: Уточнить"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "версия с молоком",
+   "service": "both",
+   "cupsMin": 60,
+   "cupsMax": 250,
+   "card": "check",
+   "cash": "check",
+   "img": "img/s-luce-milk.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "hospital",
+    "cafe"
+   ]
+  },
+  {
+   "id": "s-rhfs",
+   "cat": "super",
+   "brand": "Rhea",
+   "name": "Rhea rhFS2.touch32",
+   "type": "Напольный суперавтомат",
+   "specs": [
+    "Сенсорный экран 32\"",
+    "Напольное исполнение",
+    "Производительность: Уточнить"
+   ],
+   "price": null,
+   "milk": "check",
+   "milkNote": "уточнить",
+   "service": "self",
+   "cupsMin": 100,
+   "cupsMax": 400,
+   "card": "check",
+   "cash": "check",
+   "img": "img/s-rhfs.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas",
+    "hotel"
+   ]
+  },
+  {
+   "id": "s-grande",
+   "cat": "super",
+   "brand": "Rhea",
+   "name": "Rhea V+ grande 2 premium",
+   "type": "Суперавтомат",
+   "specs": [
+    "Индукционный нагрев Varitherm",
+    "Премиальное исполнение",
+    "Производительность: Уточнить"
+   ],
+   "price": null,
+   "milk": "check",
+   "milkNote": "уточнить",
+   "service": "both",
+   "cupsMin": 80,
+   "cupsMax": 300,
+   "card": "check",
+   "cash": "check",
+   "img": "img/s-grande.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "s-ec",
+   "cat": "super",
+   "brand": "Rhea",
+   "name": "Rhea V+ eC",
+   "type": "Суперавтомат",
+   "specs": [
+    "Индукционный нагрев Varitherm",
+    "3 канистры продуктов + вода для чая",
+    "Производительность: Уточнить"
+   ],
+   "price": null,
+   "milk": "check",
+   "milkNote": "уточнить",
+   "service": "both",
+   "cupsMin": 40,
+   "cupsMax": 150,
+   "card": "check",
+   "cash": "check",
+   "img": "img/s-ec.webp",
+   "pu": [
+    "office",
+    "hotel"
+   ]
+  },
+  {
+   "id": "s-coolmix",
+   "cat": "super",
+   "brand": "Rhea",
+   "name": "Rhea Cool mix",
+   "type": "Суперавтомат",
+   "specs": [
+    "Прозрачный бункер для зёрен",
+    "Espresso-версия: молотый кофе и порошковые продукты"
+   ],
+   "price": null,
+   "milk": "check",
+   "milkNote": "уточнить",
+   "service": "both",
+   "cupsMin": 40,
+   "cupsMax": 150,
+   "card": "check",
+   "cash": "check",
+   "img": "img/s-coolmix.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "hospital"
+   ]
+  },
+  {
+   "id": "s-kalea",
+   "cat": "super",
+   "brand": "Necta",
+   "name": "Necta Kalea",
+   "type": "Суперавтомат",
+   "specs": [
+    "Эспрессо, капучино, латте макиато",
+    "Производительность: Уточнить"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "капучино и латте макиато",
+   "service": "both",
+   "cupsMin": 40,
+   "cupsMax": 150,
+   "card": "check",
+   "cash": "check",
+   "img": "img/s-kalea.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "s-krea",
+   "cat": "super",
+   "brand": "Necta",
+   "name": "Necta Krea Touch",
+   "type": "Суперавтомат",
+   "specs": [
+    "Широкий сенсорный экран",
+    "Управление рецептами, поддержка видео"
+   ],
+   "price": null,
+   "milk": "check",
+   "milkNote": "уточнить",
+   "service": "both",
+   "cupsMin": 60,
+   "cupsMax": 250,
+   "card": "check",
+   "cash": "check",
+   "img": "img/s-krea.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "hospital",
+    "gas"
+   ]
+  },
+  {
+   "id": "s-vitro",
+   "cat": "super",
+   "brand": "Azkoyen",
+   "name": "Azkoyen Vitro",
+   "type": "Суперавтомат",
+   "specs": [
+    "Эспрессо и чай из листьев",
+    "Для кейтеринга и отелей"
+   ],
+   "price": null,
+   "milk": "check",
+   "milkNote": "уточнить",
+   "service": "both",
+   "cupsMin": 50,
+   "cupsMax": 200,
+   "card": "check",
+   "cash": "check",
+   "img": "img/s-vitro.webp",
+   "pu": [
+    "hotel",
+    "cafe",
+    "office"
+   ]
+  },
+  {
+   "id": "w-950s",
+   "cat": "super",
+   "brand": "WMF",
+   "name": "WMF 950 S",
+   "type": "Суперавтомат",
+   "specs": [
+    "Производительность: до 50 чашек в день",
+    "Размеры (Ш×Г×В): 303×528×562 мм",
+    "Мощность: 2,6–2,8 кВт, 220–240 В",
+    "Комплект с холодильником для молока 3,5 л: 1 320 000 ֏"
+   ],
+   "price": 960000,
+   "milk": "yes",
+   "milkNote": "с холодильником для молока",
+   "service": "both",
+   "cupsMax": 50,
+   "card": "module",
+   "cash": "module",
+   "img": "img/w-950s.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "w-1100s",
+   "cat": "super",
+   "brand": "WMF",
+   "name": "WMF 1100 S",
+   "type": "Суперавтомат",
+   "specs": [
+    "Кофемолки: 2 отдельные, малошумные",
+    "Бак для воды: 4,5 л; встроенный фильтр",
+    "Дисплей: цветной сенсорный, 7″",
+    "Версия OFFICE: до 80 чашек в день, 24 напитка"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "система Basic Milk",
+   "service": "both",
+   "cupsMax": 80,
+   "card": "module",
+   "cash": "module",
+   "img": "img/w-1100s.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "w-1300s",
+   "cat": "super",
+   "brand": "WMF",
+   "name": "WMF 1300 S",
+   "type": "Суперавтомат",
+   "specs": [
+    "Производительность: до 120 чашек в день",
+    "Размеры (Ш×Г×В): 325×574×670 мм",
+    "Мощность: 2,0–2,4 кВт",
+    "Две кофемолки, контейнер для порошка",
+    "Комплект с холодильником для молока 3,5 л: 3 280 000 ֏"
+   ],
+   "price": 2920000,
+   "milk": "yes",
+   "milkNote": "система Smart Milk",
+   "service": "both",
+   "cupsMax": 120,
+   "card": "module",
+   "cash": "module",
+   "img": "img/w-1300s.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "w-1500sp",
+   "cat": "super",
+   "brand": "WMF",
+   "name": "WMF 1500 S+",
+   "type": "Суперавтомат",
+   "specs": [
+    "Производительность: до 180 чашек в день",
+    "Размеры (Ш×Г×В): 325×590×716 мм",
+    "Мощность: 2,75–3,25 кВт",
+    "Две кофемолки, запираемый контейнер для порошка, подключение к воде и сливу",
+    "Комплект с холодильником для молока 3,5 л: 3 720 000 ֏"
+   ],
+   "price": 3360000,
+   "milk": "yes",
+   "milkNote": "системы Basic Milk и Easy Milk",
+   "service": "both",
+   "cupsMax": 180,
+   "card": "module",
+   "cash": "module",
+   "img": "img/w-1500sp.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "w-5000sp",
+   "cat": "super",
+   "brand": "WMF",
+   "name": "WMF 5000 S+",
+   "type": "Суперавтомат",
+   "specs": [
+    "Производительность: до 250 чашек в день",
+    "Дисплей: цветной сенсорный, 10″",
+    "Горячая вода: 160–180 чашек в час",
+    "Бункер для шоколада и других порошков"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "система Dynamic Milk",
+   "service": "both",
+   "cupsMax": 250,
+   "card": "module",
+   "cash": "module",
+   "img": "img/w-5000sp.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "w-9000sp",
+   "cat": "super",
+   "brand": "WMF",
+   "name": "WMF 9000 S+",
+   "type": "Суперавтомат",
+   "specs": [
+    "Производительность: до 350 чашек в день",
+    "Контейнеры для зёрен: до 4",
+    "Кофемолки: до 4",
+    "Одновременная выдача кофе, горячей воды и пара"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "Dynamic Milk, горячее и холодное молоко",
+   "service": "both",
+   "cupsMax": 350,
+   "card": "module",
+   "cash": "module",
+   "img": "img/w-9000sp.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "w-elev10",
+   "cat": "super",
+   "brand": "WMF",
+   "name": "WMF Elevation 10",
+   "type": "Суперавтомат",
+   "specs": [
+    "Производительность: 50 чашек в день",
+    "Дисплей: сенсорный, 7″",
+    "Бойлеры: два",
+    "Очистка молочной системы Click&Clean за 3 минуты"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "молочная система Click&Clean",
+   "service": "both",
+   "cupsMax": 50,
+   "card": "module",
+   "cash": "module",
+   "img": "img/w-elev10.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "w-peak50",
+   "cat": "super",
+   "brand": "WMF",
+   "name": "WMF Peak 50",
+   "type": "Суперавтомат",
+   "specs": [
+    "Дисплей: сенсорный, 7″",
+    "Бункеры: 2 для зёрен или топпингов",
+    "Кофемолки: 2 бесшумные",
+    "Бойлеры: 2"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "система Essential Foam",
+   "service": "both",
+   "cupsMax": 80,
+   "card": "module",
+   "cash": "module",
+   "img": "img/w-peak50.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "g-g50",
+   "cat": "super",
+   "brand": "Gaggia",
+   "name": "Gaggia G 50",
+   "type": "Суперавтомат",
+   "specs": [
+    "Версии: ES+2IN, ES+IN, ES+IN+FM",
+    "Размеры (Ш×Г×В): 308×570×560 мм",
+    "Мощность: 1900 Вт",
+    "Сенсорный экран 7″"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "сухое или свежее молоко (FM)",
+   "service": "both",
+   "cupsMax": 80,
+   "card": "check",
+   "cash": "check",
+   "img": "img/g-g50.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "g-g100",
+   "cat": "super",
+   "brand": "Gaggia",
+   "name": "Gaggia G 100",
+   "type": "Суперавтомат",
+   "specs": [
+    "Размеры (Ш×Г×В): 308×570×629 мм",
+    "Вес: 29 кг",
+    "Бункер для зёрен: 1 или 2 × 0,6 кг",
+    "Сенсорный экран 7″"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "свежее молоко PrimeMilk или сухое",
+   "service": "both",
+   "cupsMax": 100,
+   "card": "check",
+   "cash": "check",
+   "img": "img/g-g100.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "g-g300",
+   "cat": "super",
+   "brand": "Gaggia",
+   "name": "Gaggia G 300",
+   "type": "Суперавтомат",
+   "specs": [
+    "Производительность: до 150 чашек в день",
+    "Размеры (Ш×Г×В): 410×582×770 мм",
+    "Мощность: 1900–2900 Вт",
+    "Бункер для зёрен: 1,2 или 2,2 кг"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "сухое молоко",
+   "service": "both",
+   "cupsMax": 150,
+   "card": "check",
+   "cash": "check",
+   "img": "img/g-g300.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "g-g300p",
+   "cat": "super",
+   "brand": "Gaggia",
+   "name": "Gaggia G 300 Prime",
+   "type": "Суперавтомат",
+   "specs": [
+    "Производительность: до 150 чашек в день",
+    "Размеры (Ш×Г×В): 410×574×750 мм",
+    "Мощность: 1900 Вт",
+    "Бункер для зёрен: 1,2 кг"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "сухое молоко",
+   "service": "both",
+   "cupsMax": 150,
+   "card": "check",
+   "cash": "check",
+   "img": "img/g-g300p.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "g-g500",
+   "cat": "super",
+   "brand": "Gaggia",
+   "name": "Gaggia G 500",
+   "type": "Суперавтомат",
+   "specs": [
+    "Производительность: до 250 чашек в день",
+    "Размеры (Ш×Г×В): 368×586×783 мм",
+    "Мощность: 3200 Вт",
+    "Бункер для зёрен: 1 или 2 × 1,2 кг"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "PrimeMilk или LatteVelluto",
+   "service": "both",
+   "cupsMax": 250,
+   "card": "check",
+   "cash": "check",
+   "img": "img/g-g500.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "g-g700",
+   "cat": "super",
+   "brand": "Gaggia",
+   "name": "Gaggia G 700",
+   "type": "Суперавтомат",
+   "specs": [
+    "Производительность: до 300 чашек в день",
+    "Размеры (Ш×Г×В): 368×586×783 мм",
+    "Мощность: 3200 Вт",
+    "Бункеры для зёрен: 2 × 1,2 кг"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "EvoMilk, горячая и холодная пена",
+   "service": "both",
+   "cupsMax": 300,
+   "card": "check",
+   "cash": "check",
+   "img": "img/g-g700.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "g-dual",
+   "cat": "super",
+   "brand": "Gaggia",
+   "name": "Gaggia GS DualBrew",
+   "type": "Суперавтомат",
+   "specs": [
+    "Размеры (Ш×Г×В): 409×870×622 мм",
+    "Вес: 64 кг",
+    "Мощность: 3120 Вт",
+    "Бункеры для зёрен: 3 × 1 кг"
+   ],
+   "price": null,
+   "milk": "check",
+   "service": "both",
+   "card": "check",
+   "cash": "check",
+   "img": "img/g-dual.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "g-master",
+   "cat": "super",
+   "brand": "Gaggia",
+   "name": "Gaggia GS MasterBrew",
+   "type": "Суперавтомат",
+   "specs": [
+    "Производительность: 200–250 чашек в день",
+    "Размеры (Ш×Г×В): 450×525×870 мм",
+    "Бункер для зёрен: 4 кг",
+    "Сенсорный экран 12″"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "сухое молоко",
+   "service": "both",
+   "cupsMax": 250,
+   "card": "check",
+   "cash": "check",
+   "img": "img/g-master.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "v-mia",
+   "cat": "vending",
+   "brand": "FAS",
+   "name": "FAS MIA",
+   "type": "Кофейный автомат",
+   "specs": [
+    "Ёмкость 500 чашек",
+    "Экран 13,3\" с иконками меню",
+    "Модульные канистры для растворимых продуктов"
+   ],
+   "price": null,
+   "milk": "check",
+   "milkNote": "сухое молоко — уточнить конфигурацию",
+   "service": "self",
+   "cupsMin": 40,
+   "cupsMax": 300,
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-mia.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas"
+   ]
+  },
+  {
+   "id": "v-concerto",
+   "cat": "vending",
+   "brand": "Evoca",
+   "name": "Evoca Concerto Touch",
+   "type": "Кофейный автомат",
+   "specs": [
+    "Высота 1,70 м",
+    "Экран 13,3\" Full HD",
+    "Производительность: Уточнить"
+   ],
+   "price": null,
+   "milk": "check",
+   "milkNote": "уточнить",
+   "service": "self",
+   "cupsMin": 60,
+   "cupsMax": 400,
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-concerto.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas"
+   ]
+  },
+  {
+   "id": "v-maestro",
+   "cat": "vending",
+   "brand": "Evoca",
+   "name": "Evoca Maestro Touch",
+   "type": "Кофейный автомат",
+   "specs": [
+    "Сенсорный экран",
+    "Характеристики: Уточнить"
+   ],
+   "price": null,
+   "milk": "check",
+   "milkNote": "уточнить",
+   "service": "self",
+   "cupsMin": 60,
+   "cupsMax": 400,
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-maestro.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas"
+   ]
+  },
+  {
+   "id": "v-zen",
+   "cat": "vending",
+   "brand": "Azkoyen",
+   "name": "Azkoyen Zen",
+   "type": "Кофейный автомат",
+   "specs": [
+    "Создан для вендинга",
+    "Производительность: Уточнить"
+   ],
+   "price": null,
+   "milk": "check",
+   "milkNote": "уточнить",
+   "service": "self",
+   "cupsMin": 30,
+   "cupsMax": 250,
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-zen.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas"
+   ]
+  },
+  {
+   "id": "v-mistral",
+   "cat": "vending",
+   "brand": "Azkoyen",
+   "name": "Azkoyen Mistral+",
+   "type": "Кофейный автомат",
+   "specs": [
+    "Гибкая настройка под разные продукты",
+    "Производительность: Уточнить"
+   ],
+   "price": null,
+   "milk": "check",
+   "milkNote": "уточнить",
+   "service": "self",
+   "cupsMin": 30,
+   "cupsMax": 250,
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-mistral.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas"
+   ]
+  },
+  {
+   "id": "v-fas-adv",
+   "cat": "vending",
+   "brand": "FAS",
+   "name": "FAS Advanced",
+   "type": "Снековый автомат",
+   "snack": true,
+   "specs": [
+    "Fas Cloud+, Easy Click",
+    "Охлаждение Slide IN Slide OUT"
+   ],
+   "price": null,
+   "service": "self",
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-fas-adv.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas"
+   ]
+  },
+  {
+   "id": "v-fas750",
+   "cat": "vending",
+   "brand": "FAS",
+   "name": "FAS 750",
+   "type": "Снековый автомат",
+   "snack": true,
+   "specs": [
+    "6 спиралей в лотке",
+    "Easy Click, Fas Cloud+"
+   ],
+   "price": null,
+   "service": "self",
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-fas750.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas"
+   ]
+  },
+  {
+   "id": "v-orchestra",
+   "cat": "vending",
+   "brand": "Evoca",
+   "name": "Evoca Orchestra Touch",
+   "type": "Снековый автомат",
+   "snack": true,
+   "specs": [
+    "Сенсорный выбор",
+    "Лотки VisioShop"
+   ],
+   "price": null,
+   "service": "self",
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-orchestra.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas"
+   ]
+  },
+  {
+   "id": "v-g6mini",
+   "cat": "vending",
+   "brand": "Necta",
+   "name": "Necta Gusto 6 Mini",
+   "type": "Снековый автомат",
+   "snack": true,
+   "specs": [
+    "Конфигурация: 4-21",
+    "Вместимость: до 198 продуктов",
+    "Размеры (Ш×Г×В): 580×935×1080 мм",
+    "Вес: 125 кг",
+    "Мощность: 250 Вт",
+    "Цена с НДС"
+   ],
+   "price": 1560000,
+   "service": "self",
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-g6mini.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas",
+    "hotel"
+   ]
+  },
+  {
+   "id": "v-g6twin",
+   "cat": "vending",
+   "brand": "Necta",
+   "name": "Necta Gusto 6 M Twin",
+   "type": "Снековый автомат",
+   "snack": true,
+   "specs": [
+    "Конфигурация: Food 6-30",
+    "Вместимость: до 234 продуктов",
+    "Размеры (Ш×Г×В): 624×813×1700 мм",
+    "Вес: 200 кг",
+    "Мощность: 280 Вт",
+    "Температурные зоны: 2 (еда 0–4 °C, снеки 8–15 °C)",
+    "Цена с НДС"
+   ],
+   "price": 2287000,
+   "service": "self",
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-g6twin.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas",
+    "hotel"
+   ]
+  },
+  {
+   "id": "v-g6classic",
+   "cat": "vending",
+   "brand": "Necta",
+   "name": "Necta Gusto 6 Classic M",
+   "type": "Снековый автомат",
+   "snack": true,
+   "specs": [
+    "Конфигурация: Food 6-33",
+    "Вместимость: до 264 продуктов",
+    "Размеры (Ш×Г×В): 717×813×1700 мм",
+    "Вес: 200 кг",
+    "Мощность: 420/280 Вт",
+    "Температурные зоны: 2 (еда 0–4 °C, снеки 8–15 °C)",
+    "Цена с НДС"
+   ],
+   "price": 2311000,
+   "service": "self",
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-g6classic.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas",
+    "hotel"
+   ]
+  },
+  {
+   "id": "v-g6m",
+   "cat": "vending",
+   "brand": "Necta",
+   "name": "Necta Gusto 6 M",
+   "type": "Снековый автомат",
+   "snack": true,
+   "specs": [
+    "Конфигурация 6-30: 2 342 000 ֏",
+    "Конфигурация Food 6-33: 2 541 000 ֏",
+    "Вместимость: до 234–264 продуктов",
+    "Размеры (Ш×Г×В): 717×874×1700 мм",
+    "Вес: 200 кг",
+    "Мощность: 290 Вт",
+    "Температурные зоны: 2 (еда 0–4 °C, снеки 8–15 °C)",
+    "Цена с НДС"
+   ],
+   "price": 2342000,
+   "service": "self",
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-g6m.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas",
+    "hotel"
+   ]
+  },
+  {
+   "id": "v-g6l",
+   "cat": "vending",
+   "brand": "Necta",
+   "name": "Necta Gusto 6 L",
+   "type": "Снековый автомат",
+   "snack": true,
+   "specs": [
+    "Конфигурация: Food 7-36",
+    "Вместимость: до 302 продуктов",
+    "Размеры (Ш×Г×В): 717×874×1830 мм",
+    "Вес: 225 кг",
+    "Мощность: 200 Вт",
+    "Температурные зоны: 2 (еда 0–4 °C, снеки 8–15 °C)",
+    "Цена с НДС"
+   ],
+   "price": 2567000,
+   "service": "self",
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-g6l.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas",
+    "hotel"
+   ]
+  },
+  {
+   "id": "v-g8twin",
+   "cat": "vending",
+   "brand": "Necta",
+   "name": "Necta Gusto 8 Twin",
+   "type": "Снековый автомат",
+   "snack": true,
+   "specs": [
+    "Конфигурация: Food 6-44",
+    "Вместимость: до 360 продуктов",
+    "Размеры (Ш×Г×В): 767×793×1830 мм",
+    "Вес: 260 кг",
+    "Мощность: 500 Вт",
+    "Температурные зоны: 1",
+    "Цена с НДС"
+   ],
+   "price": 2471000,
+   "service": "self",
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-g8twin.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas",
+    "hotel"
+   ]
+  },
+  {
+   "id": "v-g8",
+   "cat": "vending",
+   "brand": "Necta",
+   "name": "Necta Gusto 8",
+   "type": "Снековый автомат",
+   "snack": true,
+   "specs": [
+    "Конфигурация 7-48: 2 687 000 ֏",
+    "Конфигурация Food 6-44: 2 656 000 ֏",
+    "Конфигурация Food 7-48: 2 749 000 ֏",
+    "Вместимость: до 360–390 продуктов",
+    "Размеры (Ш×Г×В): 890×793×1830 мм",
+    "Вес: 280–300 кг",
+    "Мощность: 630 Вт",
+    "Температурные зоны: 2 (еда 0–4 °C, снеки 8–15 °C)",
+    "Цена с НДС"
+   ],
+   "price": 2656000,
+   "service": "self",
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-g8.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas",
+    "hotel"
+   ]
+  },
+  {
+   "id": "v-g8classic",
+   "cat": "vending",
+   "brand": "Necta",
+   "name": "Necta Gusto 8 Classic",
+   "type": "Снековый автомат",
+   "snack": true,
+   "specs": [
+    "Конфигурация: Food 6-44",
+    "Вместимость: до 360 продуктов",
+    "Размеры (Ш×Г×В): 890×793×1830 мм",
+    "Вес: 270 кг",
+    "Мощность: 500 Вт",
+    "Температурные зоны: 2 (еда 0–4 °C, снеки 8–15 °C)",
+    "Цена с НДС"
+   ],
+   "price": 2819000,
+   "service": "self",
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-g8classic.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas",
+    "hotel"
+   ]
+  },
+  {
+   "id": "v-g8lift",
+   "cat": "vending",
+   "brand": "Necta",
+   "name": "Necta Gusto 8 Lift",
+   "type": "Снековый автомат",
+   "snack": true,
+   "specs": [
+    "Конфигурация: Lift 5-40",
+    "Вместимость: до 240 продуктов",
+    "Размеры (Ш×Г×В): 900×793×1830 мм",
+    "Вес: 300 кг",
+    "Мощность: 500 Вт",
+    "Температурные зоны: 1",
+    "Цена с НДС"
+   ],
+   "price": 3051000,
+   "service": "self",
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-g8lift.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas",
+    "hotel"
+   ]
+  },
+  {
+   "id": "v-g8pro",
+   "cat": "vending",
+   "brand": "Necta",
+   "name": "Necta Gusto 8 Pro",
+   "type": "Снековый автомат",
+   "snack": true,
+   "specs": [
+    "Конфигурация Food 6-48: 3 042 000 ֏",
+    "Конфигурация Food 7-53: 3 200 000 ֏",
+    "Вместимость: до 415–466 продуктов",
+    "Размеры (Ш×Г×В): 900×790×1830 мм",
+    "Вес: 300 кг",
+    "Мощность: 630 Вт",
+    "Температурные зоны: 3",
+    "Цена с НДС"
+   ],
+   "price": 3042000,
+   "service": "self",
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-g8pro.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas",
+    "hotel"
+   ]
+  },
+  {
+   "id": "v-g8protouch",
+   "cat": "vending",
+   "brand": "Necta",
+   "name": "Necta Gusto 8 Pro Touch",
+   "type": "Снековый автомат",
+   "snack": true,
+   "specs": [
+    "Конфигурация: Food 7-53",
+    "Вместимость: до 466 продуктов",
+    "Размеры (Ш×Г×В): 900×790×1830 мм",
+    "Вес: 300 кг",
+    "Мощность: 630 Вт",
+    "Температурные зоны: 3",
+    "Цена с НДС"
+   ],
+   "price": 3927000,
+   "service": "self",
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-g8protouch.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas",
+    "hotel"
+   ]
+  },
+  {
+   "id": "v-gdrumc",
+   "cat": "vending",
+   "brand": "Necta",
+   "name": "Necta Gusto Drum Classic",
+   "type": "Снековый автомат",
+   "snack": true,
+   "specs": [
+    "Конфигурация: 10 барабанов",
+    "Вместимость: до 180 продуктов",
+    "Размеры (Ш×Г×В): 850×895×1830 мм",
+    "Вес: 320 кг",
+    "Мощность: 950 Вт",
+    "Цена с НДС"
+   ],
+   "price": 4598000,
+   "service": "self",
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-gdrumc.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas",
+    "hotel"
+   ]
+  },
+  {
+   "id": "v-gdrum",
+   "cat": "vending",
+   "brand": "Necta",
+   "name": "Necta Gusto Drum",
+   "type": "Снековый автомат",
+   "snack": true,
+   "specs": [
+    "Конфигурация: 8 барабанов",
+    "Вместимость: до 141 продуктов",
+    "Размеры (Ш×Г×В): 850×895×1830 мм",
+    "Вес: 320 кг",
+    "Мощность: 950 Вт",
+    "Цена с НДС"
+   ],
+   "price": 5191000,
+   "service": "self",
+   "card": "module",
+   "cash": "module",
+   "img": "img/v-gdrum.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas",
+    "hotel"
+   ]
+  },
+  {
+   "id": "a-cashless",
+   "cat": "acc",
+   "brand": "Под модель",
+   "name": "Модуль оплаты банковской картой",
+   "type": "Платёжный модуль",
+   "specs": [
+    "Бесконтактная оплата картой и телефоном",
+    "Совместимость с моделью: Уточнить"
+   ],
+   "price": null,
+   "img": "img/a-cashless.webp",
+   "pu": [
+    "office",
+    "hospital",
+    "gas",
+    "hotel"
+   ]
+  },
+  {
+   "id": "a-coin",
+   "cat": "acc",
+   "brand": "Под модель",
+   "name": "Монетоприёмник с выдачей сдачи",
+   "type": "Платёжный модуль",
+   "specs": [
+    "Приём монет",
+    "Совместимость с моделью: Уточнить"
+   ],
+   "price": null,
+   "img": "img/wa-coinchanger.webp",
+   "pu": [
+    "hospital",
+    "gas",
+    "office"
+   ]
+  },
+  {
+   "id": "a-bill",
+   "cat": "acc",
+   "brand": "Под модель",
+   "name": "Купюроприёмник",
+   "type": "Платёжный модуль",
+   "specs": [
+    "Приём банкнот",
+    "Совместимость с моделью: Уточнить"
+   ],
+   "price": null,
+   "img": "",
+   "pu": [
+    "hospital",
+    "gas"
+   ]
+  },
+  {
+   "id": "a-fridge",
+   "cat": "acc",
+   "brand": "Под модель",
+   "name": "Холодильник для молока",
+   "type": "Оборудование",
+   "specs": [
+    "Для машин со свежим молоком",
+    "Объём: Уточнить"
+   ],
+   "price": null,
+   "img": "img/wa-cooler35.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "a-filter",
+   "cat": "acc",
+   "brand": "Под модель",
+   "name": "Фильтр для воды",
+   "type": "Оборудование",
+   "specs": [
+    "Защита от накипи",
+    "Ресурс: Уточнить"
+   ],
+   "price": null,
+   "img": "img/wa-filter.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel",
+    "hospital",
+    "gas"
+   ]
+  },
+  {
+   "id": "wa-cooler35",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Countertop Cooler 3.5 l",
+   "type": "Холодильник для молока",
+   "specs": [
+    "Объём контейнера: 3,5 л",
+    "Размеры (Ш×Г×В): 228×469×344 мм",
+    "Мощность: 0,08 кВт, 220–240 В",
+    "Совместимость: WMF 950 S, 1100 S, 1300 S, 1500 S+, 5000 S+, 9000 S+"
+   ],
+   "price": 360000,
+   "img": "img/wa-cooler35.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Молоко и чашки",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-cooler35dt",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Countertop Cooler 3.5 l с цифровым термостатом",
+   "type": "Холодильник для молока",
+   "specs": [
+    "Объём контейнера: 3,5 л",
+    "Размеры (Ш×Г×В): 228×463×392 мм",
+    "Цифровой термостат",
+    "Совместимость: WMF 1100 S, 1500 S+, 5000 S+, 9000 S+"
+   ],
+   "price": null,
+   "img": "img/wa-cooler35dt.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Молоко и чашки",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-cooler25",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Countertop Cooler 2.5 l",
+   "type": "Холодильник для молока",
+   "specs": [
+    "Объём: 2,5 л",
+    "Размеры (Ш×Г×В): 160×435×430 мм",
+    "Совместимость: WMF Elevation 10, Peak 50 и другие суперавтоматы"
+   ],
+   "price": null,
+   "img": "img/wa-cooler25.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Молоко и чашки",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-cooler65",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Countertop Cooler 6.5 l",
+   "type": "Холодильник для молока",
+   "specs": [
+    "Объём: 6,5 л",
+    "Размеры (Ш×Г×В): 230×530×353 мм",
+    "Совместимость: WMF 1100 S, 1500 S+, 5000 S+, 9000 S+"
+   ],
+   "price": null,
+   "img": "img/wa-cooler65.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Молоко и чашки",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-centercooler",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Center Cooler 10 l",
+   "type": "Холодильник для молока",
+   "specs": [
+    "Объём контейнера: 10,5 л",
+    "Размеры (Ш×Г×В): 261×469×531 мм",
+    "Совместимость: WMF 1500 S+, 5000 S+, 9000 S+"
+   ],
+   "price": null,
+   "img": "img/wa-centercooler.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Молоко и чашки",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-umk",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Under-machine Cooler 9.5 l",
+   "type": "Холодильник для молока",
+   "specs": [
+    "Объём: 9,5 л",
+    "Размеры (Ш×Г×В): 345×539×300 мм",
+    "Установка под кофемашиной",
+    "Совместимость: WMF 1500 S+, 5000 S+"
+   ],
+   "price": null,
+   "img": "img/wa-umk.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Молоко и чашки",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-umk9000",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Under-machine Cooler 9.5 l для WMF 9000 S+",
+   "type": "Холодильник для молока",
+   "specs": [
+    "Объём: 9,5 л",
+    "Размеры (Ш×Г×В): 406×539×265 мм",
+    "Совместимость: WMF 9000 S+"
+   ],
+   "price": null,
+   "img": "img/wa-umk9000.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Молоко и чашки",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-cupcool-n",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Cup&Cool narrow",
+   "type": "Холодильник для молока",
+   "specs": [
+    "Холодильник 4,5 л и подогреватель чашек в одном корпусе",
+    "Полки с подогревом: 3, на 45–190 чашек",
+    "Размеры (Ш×Г×В): 286×566×530 мм"
+   ],
+   "price": null,
+   "img": "img/wa-cupcool-n.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Молоко и чашки",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-cupcool-w",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Cup&Cool wide",
+   "type": "Холодильник для молока",
+   "specs": [
+    "Холодильник 9,5 л и подогреватель чашек в одном корпусе",
+    "Полки с подогревом: 2, на 45–130 чашек",
+    "Размеры (Ш×Г×В): 368×565×530 мм"
+   ],
+   "price": null,
+   "img": "img/wa-cupcool-w.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Молоко и чашки",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-cuprack-n",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Cup Rack narrow",
+   "type": "Подогреватель чашек",
+   "specs": [
+    "Вместимость: 60–260 чашек",
+    "Полки с подогревом: 4",
+    "Размеры (Ш×Г×В): 286×539×530 мм"
+   ],
+   "price": null,
+   "img": "img/wa-cuprack-n.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Молоко и чашки",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-cuprack-w",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Cup Rack wide",
+   "type": "Подогреватель чашек",
+   "specs": [
+    "Вместимость: 88–320 чашек",
+    "Полки с подогревом: 4",
+    "Размеры (Ш×Г×В): 368×539×530 мм"
+   ],
+   "price": null,
+   "img": "img/wa-cuprack-w.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Молоко и чашки",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-milktank",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Milk tank",
+   "type": "Аксессуар",
+   "specs": [
+    "Вместимость: до 18 л охлаждённого молока",
+    "Размеры (Ш×Г×В): 460×310×280 мм",
+    "Совместимость: WMF 1500 S+, 5000 S+, 9000 S+"
+   ],
+   "price": null,
+   "img": "img/wa-milktank.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Молоко и чашки",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-syrup",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Syrup Station",
+   "type": "Аксессуар",
+   "specs": [
+    "Бутылки: от 1 до 4 сиропов",
+    "Размеры (Ш×Г×В): 261×469×531 мм",
+    "Запираемая дверца",
+    "Совместимость: WMF 1500 S+, 5000 S+, 9000 S+"
+   ],
+   "price": null,
+   "img": "img/wa-syrup.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Молоко и чашки",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-cupdisp",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Paper cup dispenser",
+   "type": "Аксессуар",
+   "specs": [
+    "Две стопки стаканов диаметром 60–90 мм",
+    "Размеры (Ш×Г×В): 230×500×192 мм",
+    "Совместимость: все кофемашины WMF"
+   ],
+   "price": null,
+   "img": "img/wa-cupdisp.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Молоко и чашки",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-cardreader",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Card Reader",
+   "type": "Платёжный модуль",
+   "specs": [
+    "Оплата картой, протокол MDB",
+    "Размеры (Ш×Г×В): 130×350×500 мм",
+    "Совместимость: WMF 1100 S, 1300 S, 1500 S+, 5000 S+, 9000 S+, 1500 F, 9000 F"
+   ],
+   "price": null,
+   "img": "img/wa-cardreader.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Оплата",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-coinchanger",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Coin Changer",
+   "type": "Платёжный модуль",
+   "specs": [
+    "Приём монет с выдачей сдачи",
+    "До 99 цен на напитки",
+    "Размеры (Ш×Г×В): 105×350×500 мм"
+   ],
+   "price": null,
+   "img": "img/wa-coinchanger.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Оплата",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-coinchecker",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Coin Checker",
+   "type": "Платёжный модуль",
+   "specs": [
+    "Приём монет без сдачи",
+    "До 99 цен или бесплатная выдача",
+    "Размеры (Ш×Г×В): 105×350×502 мм"
+   ],
+   "price": null,
+   "img": "img/wa-coinchecker.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Оплата",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-filter",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Water filter sets",
+   "type": "Фильтр для воды",
+   "specs": [
+    "Набор 1: WMF 1100 S, 1300 S, 1500 S+, 1500 F",
+    "Набор 2: WMF espresso NEXT, 5000 S+, 9000 S+",
+    "Набор 3: WMF 9000 F",
+    "Картриджи AquaBasic, AquaProtect, AquaExcellence"
+   ],
+   "price": null,
+   "img": "img/wa-filter.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Вода и уход",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-grounds",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Grounds Separator",
+   "type": "Аксессуар",
+   "specs": [
+    "Вместимость: 12 л",
+    "Размеры (Ш×Г×В): 314×440×579 мм",
+    "Совместимость: WMF 9000 F"
+   ],
+   "price": null,
+   "img": "img/wa-grounds.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Вода и уход",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-thermal",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Thermal Container",
+   "type": "Аксессуар",
+   "specs": [
+    "Держит кофе при 85 °C",
+    "Нержавеющая сталь снаружи, стекло внутри",
+    "Совместимость: WMF 9000 F"
+   ],
+   "price": null,
+   "img": "img/wa-thermal.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Вода и уход",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-techgroup",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Technical group with external booster pump",
+   "type": "Аксессуар",
+   "specs": [
+    "Баки: 25 л чистой и 13 л отработанной воды",
+    "Размеры (Ш×Г×В): 525×540×620 мм",
+    "Для работы без водопровода"
+   ],
+   "price": null,
+   "img": "img/wa-techgroup.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Тумбы и стойки",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-station58",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Coffee Station 58/58+",
+   "type": "Подставка и мебель",
+   "specs": [
+    "Размеры (Ш×Г×В): 580×600×900 мм",
+    "Бак 25 л чистой и 13 л отработанной воды (опция)",
+    "Вес: 33 кг"
+   ],
+   "price": null,
+   "img": "img/wa-station58.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Тумбы и стойки",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-station85",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Mobile Coffee Station 85+",
+   "type": "Подставка и мебель",
+   "specs": [
+    "Размеры (Ш×Г×В): 850×780×900 мм",
+    "Баки: 25 л чистой и 13 л отработанной воды",
+    "Оборудование до 3,3 кВт"
+   ],
+   "price": null,
+   "img": "img/wa-station85.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Тумбы и стойки",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "wa-station125",
+   "cat": "acc",
+   "brand": "WMF",
+   "name": "WMF Mobile Coffee Station 125+",
+   "type": "Подставка и мебель",
+   "specs": [
+    "Размеры (Ш×Г×В): 1250×780×900 мм",
+    "Баки: 25 л чистой и 13 л отработанной воды",
+    "Оборудование до 3,3 кВт"
+   ],
+   "price": null,
+   "img": "img/wa-station125.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Тумбы и стойки",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "WMF"
+  },
+  {
+   "id": "sc-tabs",
+   "cat": "acc",
+   "brand": "Saeco",
+   "name": "Saeco таблетки для чистки кофейной группы",
+   "type": "Средство для ухода",
+   "specs": [
+    "Раз в месяц или после 500 порций",
+    "2 упаковки по 12 шт., в каждой 10 таблеток"
+   ],
+   "price": null,
+   "img": "img/sc-tabs.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Вода и уход",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "Saeco"
+  },
+  {
+   "id": "sc-milk",
+   "cat": "acc",
+   "brand": "Saeco",
+   "name": "Saeco порошок для чистки молочной системы",
+   "type": "Средство для ухода",
+   "specs": [
+    "Глубокая очистка молочного контура",
+    "Удаляет остатки молока"
+   ],
+   "price": null,
+   "img": "img/sc-milk.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Вода и уход",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "Saeco"
+  },
+  {
+   "id": "sc-brita",
+   "cat": "acc",
+   "brand": "Saeco",
+   "name": "Фильтр для воды Brita Intenza",
+   "type": "Фильтр для воды",
+   "specs": [
+    "Снижает жёсткость воды",
+    "Убирает посторонние привкусы",
+    "Настройка Intenza Aroma System под жёсткость воды"
+   ],
+   "price": null,
+   "img": "img/sc-brita.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Вода и уход",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "Saeco"
+  },
+  {
+   "id": "sc-desc250",
+   "cat": "acc",
+   "brand": "Saeco",
+   "name": "Saeco средство от накипи 250 мл",
+   "type": "Средство для ухода",
+   "specs": [
+    "Объём: 250 мл",
+    "Минимальный заказ: 10 шт."
+   ],
+   "price": null,
+   "img": "img/sc-desc250.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Вода и уход",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "Saeco"
+  },
+  {
+   "id": "sc-desc",
+   "cat": "acc",
+   "brand": "Saeco",
+   "name": "Saeco средство от накипи",
+   "type": "Средство для ухода",
+   "specs": [
+    "Удаляет накипь из гидравлического контура",
+    "Сохраняет вкус напитков"
+   ],
+   "price": null,
+   "img": "img/sc-desc.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Вода и уход",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "Saeco"
+  },
+  {
+   "id": "sc-brush",
+   "cat": "acc",
+   "brand": "Saeco",
+   "name": "Saeco щётка для чистки",
+   "type": "Аксессуар",
+   "specs": [
+    "Убирает остатки молотого кофе из сервисного отсека"
+   ],
+   "price": null,
+   "img": "img/sc-brush.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Вода и уход",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "Saeco"
+  },
+  {
+   "id": "sc-grease",
+   "cat": "acc",
+   "brand": "Saeco",
+   "name": "Saeco смазка для кофейной группы",
+   "type": "Средство для ухода",
+   "specs": [
+    "Для регулярной смазки направляющих и поршня кофейной группы"
+   ],
+   "price": null,
+   "img": "img/sc-grease.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Вода и уход",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "Saeco"
+  },
+  {
+   "id": "sc-tester",
+   "cat": "acc",
+   "brand": "Saeco",
+   "name": "Saeco тест жёсткости воды",
+   "type": "Аксессуар",
+   "specs": [
+    "Полоска для настройки жёсткости воды",
+    "Опустить в воду на 1 секунду и сверить с таблицей в инструкции"
+   ],
+   "price": null,
+   "img": "img/sc-tester.webp",
+   "pu": [
+    "office",
+    "cafe",
+    "hotel"
+   ],
+   "ai": "Вода и уход",
+   "fits": [
+    "super",
+    "machines"
+   ],
+   "fb": "Saeco"
+  },
+  {
+   "id": "w-1500f",
+   "cat": "machines",
+   "brand": "WMF",
+   "name": "WMF 1500 F",
+   "type": "Фильтр-кофемашина",
+   "specs": [
+    "Ёмкость: 4 л",
+    "Скорость: 7 секунд на чашку",
+    "Кофемолки: 2 встроенные",
+    "Приготовление Cold Brew"
+   ],
+   "price": null,
+   "milk": "no",
+   "service": "both",
+   "cupsMax": 220,
+   "card": "module",
+   "cash": "module",
+   "img": "img/w-1500f.webp",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe",
+    "gas"
+   ]
+  },
+  {
+   "id": "w-9000f",
+   "cat": "machines",
+   "brand": "WMF",
+   "name": "WMF 9000 F",
+   "type": "Фильтр-кофемашина",
+   "specs": [
+    "Производительность: до 500 чашек в час",
+    "Бункер для кофе: 2,5 кг",
+    "Дисплей: цветной сенсорный, 10″",
+    "Внешний термоконтейнер: 20 или 40 л"
+   ],
+   "price": null,
+   "milk": "no",
+   "service": "both",
+   "cupsMax": 1000,
+   "card": "module",
+   "cash": "module",
+   "img": "img/w-9000f.webp",
+   "pu": [
+    "hotel",
+    "office",
+    "hospital"
+   ]
+  },
+  {
+   "id": "w-espnext",
+   "cat": "machines",
+   "brand": "WMF",
+   "name": "WMF espresso NEXT",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Производительность: до 300 чашек в день",
+    "Встроенная кофемолка",
+    "Автоматическая дозировка и темперовка",
+    "Американо одной кнопкой"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "Auto Steam: автоматическая молочная пена",
+   "service": "staff",
+   "cupsMax": 300,
+   "card": "no",
+   "cash": "no",
+   "img": "img/w-espnext.webp",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "m-aurora",
+   "cat": "machines",
+   "brand": "Saeco",
+   "name": "Saeco Aurora",
+   "type": "Автоматическая кофемашина",
+   "specs": [
+    "Версии: B1, B2, M1, M2",
+    "Сенсорный интерфейс с фото напитков",
+    "Конические стальные жернова",
+    "Отдельный выход горячей воды"
+   ],
+   "price": null,
+   "milk": "check",
+   "milkNote": "молочные напитки в версиях M1 и M2",
+   "service": "both",
+   "card": "check",
+   "cash": "check",
+   "img": "",
+   "pu": [
+    "office",
+    "hotel"
+   ]
+  },
+  {
+   "id": "m-iper",
+   "cat": "machines",
+   "brand": "Saeco",
+   "name": "Saeco Iperautomatica Premium",
+   "type": "Автоматическая кофемашина",
+   "specs": [
+    "Высота: 550 мм",
+    "Напитки: до 8 вариантов",
+    "Кофе в зёрнах и 2 растворимых продукта"
+   ],
+   "price": null,
+   "milk": "check",
+   "milkNote": "растворимые ингредиенты",
+   "service": "both",
+   "card": "check",
+   "cash": "check",
+   "img": "",
+   "pu": [
+    "office",
+    "hotel"
+   ]
+  },
+  {
+   "id": "m-se50",
+   "cat": "machines",
+   "brand": "Saeco",
+   "name": "Saeco SE50",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Размеры (Ш×Г×В): 280×425×477 мм",
+    "Вес: 20 кг",
+    "Мощность: 2600 Вт",
+    "Бойлеры: 2 термоблока, бак 2,5 л"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "g-gt3",
+   "cat": "machines",
+   "brand": "Gaggia",
+   "name": "Gaggia GT 3",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Версии: 1 группа, 2 группы, 2 группы Compact",
+    "Бойлер: 5, 11 или 8 л",
+    "Мощность: 2500–3750 Вт",
+    "Цветной дисплей 1,54″"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/g-gt3.webp",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "g-gt7",
+   "cat": "machines",
+   "brand": "Gaggia",
+   "name": "Gaggia GT 7",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Версии: 2 или 3 группы",
+    "Мощность: 4200 или 5500 Вт",
+    "Паровой бойлер: 13 или 18 л",
+    "Дисплей TFT 2,8″"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка Cool Touch",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/g-gt7.webp",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "g-vetro",
+   "cat": "machines",
+   "brand": "Gaggia",
+   "name": "Gaggia La Vetro",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Версии: 2 или 3 группы, стандартная или Tall Cup",
+    "Бойлер: 13 или 18 л",
+    "Вес: 55 или 66 кг",
+    "Autosteam в версии La Vetro pro"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка, Autosteam в версии pro",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/g-vetro.webp",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "g-ruby",
+   "cat": "machines",
+   "brand": "Gaggia",
+   "name": "Gaggia Ruby",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Версии: Ruby, Ruby Pro, Ruby Pro 2",
+    "Мощность: 1640–2640 Вт",
+    "Бойлер: 1,5–6,5 л",
+    "Бак для воды или подключение к водопроводу"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/g-ruby.webp",
+   "pu": [
+    "cafe",
+    "hotel",
+    "office"
+   ]
+  },
+  {
+   "id": "lsm-v6",
+   "cat": "machines",
+   "brand": "La San Marco",
+   "name": "La San Marco La V6",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Шесть групп, рычажная система CLASS® и обслуживание с любой стороны (360°)."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/lsm-v6.webp",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "lsm-levalux",
+   "cat": "machines",
+   "brand": "La San Marco",
+   "name": "La San Marco La Leva Luxury",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Прозрачный стеклянный корпус и отдельная PID-настройка температуры каждой группы."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/lsm-levalux.webp",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "lsm-elux",
+   "cat": "machines",
+   "brand": "La San Marco",
+   "name": "La San Marco La E.Luxury",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Прозрачный стеклянный корпус, RGB-подсветка и сенсорные экраны 2,8″."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/lsm-elux.webp",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "lsm-d",
+   "cat": "machines",
+   "brand": "La San Marco",
+   "name": "La San Marco La D.",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Температура каждой группы настраивается под порцию."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/lsm-d.webp",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "lsm-80",
+   "cat": "machines",
+   "brand": "La San Marco",
+   "name": "La San Marco La 80",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Графический дисплей и электронная PID-регулировка температуры бойлера."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/lsm-80.webp",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "lsm-105",
+   "cat": "machines",
+   "brand": "La San Marco",
+   "name": "La San Marco La 105",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Дизайн Sottsass Associati и отдельная настройка температуры групп (IGTS)."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/lsm-105.webp",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "lsm-2020",
+   "cat": "machines",
+   "brand": "La San Marco",
+   "name": "La San Marco La 20/20",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Клавиатуры с подсветкой, управление предсмачиванием и очисткой."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/lsm-2020.webp",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "lsm-2020leva",
+   "cat": "machines",
+   "brand": "La San Marco",
+   "name": "La San Marco La 20/20 Leva",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Рычажная экстракция и автоматический контроль уровня воды в бойлере."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/lsm-2020leva.webp",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "lsm-delecta",
+   "cat": "machines",
+   "brand": "La San Marco",
+   "name": "La San Marco La Delecta",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Высота под чашку 140 мм и съёмные подставки для чашек разной высоты."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/lsm-delecta.webp",
+   "pu": [
+    "cafe",
+    "hotel",
+    "office"
+   ]
+  },
+  {
+   "id": "lsm-100",
+   "cat": "machines",
+   "brand": "La San Marco",
+   "name": "La San Marco La 100",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Полуавтоматическое управление, предсмачивание и настройка температуры группы (IGTS)."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/lsm-100.webp",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "lsm-pp",
+   "cat": "machines",
+   "brand": "La San Marco",
+   "name": "La San Marco La 20/20 Plug & Play",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Одна группа, встроенный бак для воды и четыре программируемые порции."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/lsm-pp.webp",
+   "pu": [
+    "cafe",
+    "office",
+    "hotel"
+   ]
+  },
+  {
+   "id": "g-reale",
+   "cat": "machines",
+   "brand": "Gaggia",
+   "name": "Gaggia La Reale",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Отдельные бойлеры: 11 л для пара и 0,8 л для кофе."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/g-reale.webp",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "g-giusta",
+   "cat": "machines",
+   "brand": "Gaggia",
+   "name": "Gaggia La Giusta",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Паровая система PowerSteam HT и подогрев чашек."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/g-giusta.webp",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "g-precisa",
+   "cat": "machines",
+   "brand": "Gaggia",
+   "name": "Gaggia La Precisa",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Подогрев чашек и сменные боковые панели."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/g-precisa.webp",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "g-vetropro",
+   "cat": "machines",
+   "brand": "Gaggia",
+   "name": "Gaggia La Vetro Pro",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Версия Powered с нагревателем бойлера 3500 Вт."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/g-vetropro.webp",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "g-nera",
+   "cat": "machines",
+   "brand": "Gaggia",
+   "name": "Gaggia La Nera",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Две группы в корпусе шириной всего 570 мм."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/g-nera.webp",
+   "pu": [
+    "cafe",
+    "hotel",
+    "office"
+   ]
+  },
+  {
+   "id": "g-dea",
+   "cat": "machines",
+   "brand": "Gaggia",
+   "name": "Gaggia La Dea",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Медная отделка, встроенный бак 2 л и вибрационный насос."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "img": "img/g-dea.webp",
+   "pu": [
+    "cafe",
+    "office"
+   ]
+  },
+  {
+   "id": "sch-soul",
+   "cat": "super",
+   "brand": "Schaerer",
+   "name": "Schaerer Coffee Soul",
+   "type": "Суперавтомат",
+   "specs": [
+    "Производительность: до 250 чашек в день",
+    "Более 100 напитков, горячие и холодные"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "свежее молоко, горячая и холодная пенка",
+   "service": "both",
+   "card": "module",
+   "cash": "module",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe",
+    "gas"
+   ],
+   "cupsMax": 250
+  },
+  {
+   "id": "sch-skye",
+   "cat": "super",
+   "brand": "Schaerer",
+   "name": "Schaerer Coffee Skye",
+   "type": "Суперавтомат",
+   "specs": [
+    "Производительность: до 180 чашек в день",
+    "Компактная, можно ставить без подключения к воде"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "свежее молоко, горячая и холодная пенка (опция)",
+   "service": "both",
+   "card": "module",
+   "cash": "module",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ],
+   "cupsMax": 180
+  },
+  {
+   "id": "hlf-1700",
+   "cat": "super",
+   "brand": "HLF",
+   "name": "HLF 1700",
+   "type": "Суперавтомат",
+   "specs": [
+    "Компактная машина с сенсорным экраном",
+    "Бак для воды 3,5 л: больше 100 напитков"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "свежее молоко, пенка ProMilk",
+   "service": "both",
+   "card": "module",
+   "cash": "module",
+   "pu": [
+    "office",
+    "hotel"
+   ]
+  },
+  {
+   "id": "hlf-2700",
+   "cat": "super",
+   "brand": "HLF",
+   "name": "HLF 2700",
+   "type": "Суперавтомат",
+   "specs": [
+    "Два напитка одновременно",
+    "До 3 контейнеров для порошка по 350 г"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "свежее молоко, пенка ProMilk",
+   "service": "both",
+   "card": "module",
+   "cash": "module",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  },
+  {
+   "id": "hlf-3700",
+   "cat": "super",
+   "brand": "HLF",
+   "name": "HLF 3700",
+   "type": "Суперавтомат",
+   "specs": [
+    "Два вида кофе в зёрнах",
+    "Два напитка одновременно"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "два вида молока, горячая и холодная пенка",
+   "service": "both",
+   "card": "module",
+   "cash": "module",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe",
+    "gas"
+   ]
+  },
+  {
+   "id": "hlf-5700",
+   "cat": "super",
+   "brand": "HLF",
+   "name": "HLF 5700",
+   "type": "Суперавтомат",
+   "specs": [
+    "Американо за 7 секунд",
+    "Два вида кофе в зёрнах, до 4 контейнеров для порошка"
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "два вида молока, горячая и холодная пенка",
+   "service": "both",
+   "card": "module",
+   "cash": "module",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe",
+    "gas"
+   ]
+  },
+  {
+   "id": "ast-st",
+   "cat": "machines",
+   "brand": "Astoria",
+   "name": "Astoria Blend ST400 / ST800",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Для большого потока гостей: вкус как у бариста, а работать проще, почти как с автоматом."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "ast-ab200",
+   "cat": "machines",
+   "brand": "Astoria",
+   "name": "Astoria Blend AB200",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Рабочая машина для кафе: регулируемый поддон, удобные паровые трубки."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "ast-plus4you",
+   "cat": "machines",
+   "brand": "Astoria",
+   "name": "Astoria Tech Plus4You Advantage",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Отдельный бойлер на каждую группу, подсветка рабочей зоны."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "ast-hollywood",
+   "cat": "machines",
+   "brand": "Astoria",
+   "name": "Astoria Flow Hollywood",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Таймер на каждой группе, широкие паровые трубки, LED-подсветка."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "ast-core600",
+   "cat": "machines",
+   "brand": "Astoria",
+   "name": "Astoria Flow Core 600",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Простая современная машина, есть версия с сенсорным экраном."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "ast-sabrina",
+   "cat": "machines",
+   "brand": "Astoria",
+   "name": "Astoria Flow Sabrina",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Дизайн в стиле 60-х, таймер на каждой группе, статистика работы."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "ast-pratic",
+   "cat": "machines",
+   "brand": "Astoria",
+   "name": "Astoria Blend Pratic Avant XTRA",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Узкая машина, порции программируются кнопками."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "ast-mira",
+   "cat": "machines",
+   "brand": "Astoria",
+   "name": "Astoria Blend Mira",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Компактная машина для бариста: таймер, одинаковый результат каждый раз."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "ast-tanya",
+   "cat": "machines",
+   "brand": "Astoria",
+   "name": "Astoria Blend Tanya R",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Простая и надёжная машина, есть полуавтоматическая и электронная версии."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "cime-saturno",
+   "cat": "machines",
+   "brand": "CIME",
+   "name": "CIME Saturno MB-60",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Отдельный бойлер для каждой группы, на выбор три цвета корпуса."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "cime-co03",
+   "cat": "machines",
+   "brand": "CIME",
+   "name": "CIME CO-03 NEO",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Корпус из нержавеющей стали, LED-подсветка, есть подогрев чашек."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "cime-luna",
+   "cat": "machines",
+   "brand": "CIME",
+   "name": "CIME Luna SB-20 Timer",
+   "type": "Профессиональная рожковая",
+   "specs": [
+    "Компактная машина с таймером для точного приготовления эспрессо."
+   ],
+   "price": null,
+   "milk": "yes",
+   "milkNote": "паровая трубка",
+   "service": "staff",
+   "card": "no",
+   "cash": "no",
+   "pu": [
+    "cafe",
+    "hotel"
+   ]
+  },
+  {
+   "id": "rh-tt3pro",
+   "cat": "super",
+   "brand": "Rhea",
+   "name": "Rhea rhTT3.pro",
+   "type": "Суперавтомат",
+   "specs": [
+    "Настольная машина, помещается под шкафом",
+    "До 12 напитков одной кнопкой"
+   ],
+   "price": null,
+   "milk": "no",
+   "milkNote": "",
+   "service": "both",
+   "card": "no",
+   "cash": "no",
+   "pu": [
+    "office",
+    "hotel",
+    "cafe"
+   ]
+  }
+ ],
+ "purposes": [
+  {
+   "id": "office",
+   "img": "img/pur-office.webp",
+   "name": "Офис",
+   "text": "Кухни, переговорные, ресепшен и зоны отдыха"
+  },
+  {
+   "id": "cafe",
+   "img": "img/pur-cafe.webp",
+   "name": "Кафе или ресторан",
+   "text": "Бар, кофейная точка, завтраки"
+  },
+  {
+   "id": "hotel",
+   "img": "img/pur-hotel.webp",
+   "name": "Отель",
+   "text": "Лобби, бар, номера и зал для завтраков"
+  },
+  {
+   "id": "hospital",
+   "img": "img/pur-hospital.webp",
+   "name": "Больница",
+   "text": "Холлы, зоны ожидания, кафетерии для персонала"
+  },
+  {
+   "id": "gas",
+   "img": "img/pur-gas.webp",
+   "name": "АЗС",
+   "text": "Самообслуживание с оплатой у аппарата"
+  }
+ ],
+ "banners": [
+  {
+   "id": "b0",
+   "img": "img/ban-b0.webp",
+   "cat": "arahet",
+   "brand": "",
+   "title": "Arahet National Coffee Company",
+   "text": "Наш кофе Tusker и Ivory — свежая обжарка для офисов и HoReCa",
+   "cta": "Кофе Arahet"
+  },
+  {
+   "id": "b1",
+   "img": "img/ban-b1.webp",
+   "cat": "coffee",
+   "brand": "Pellini",
+   "title": "Pellini — итальянская классика",
+   "text": "Pellini TOP — 100% арабика в зёрнах, 16 000 ֏ за упаковку",
+   "cta": "Смотреть Pellini"
+  },
+  {
+   "id": "b2",
+   "img": "img/ban-b2.webp",
+   "cat": "super",
+   "brand": "Rhea",
+   "title": "Суперавтоматы Rhea",
+   "text": "Luce zero.touch и V+ с сенсорным экраном для офисов и холлов",
+   "cta": "Смотреть суперавтоматы"
+  },
+  {
+   "id": "b3",
+   "img": "img/ban-b3.webp",
+   "cat": "vending",
+   "brand": "",
+   "title": "Вендинг для АЗС",
+   "text": "Автоматы FAS, Evoca и Azkoyen с модулями оплаты картой и наличными",
+   "cta": "Смотреть вендинг"
+  },
+  {
+   "id": "b4",
+   "img": "img/ban-b4.webp",
+   "cat": "coffee",
+   "brand": "Kimbo",
+   "title": "Kimbo — вкус Неаполя",
+   "text": "Kimbo Extra Cream от 13 000 ֏/кг для кафе и ресторанов",
+   "cta": "Смотреть Kimbo"
+  }
+ ],
+ "clients": [
+  "VMware",
+  "Yandex",
+  "P&G",
+  "Bana",
+  "Shell",
+  "Freedom24",
+  "VOLO"
+ ]
+}
