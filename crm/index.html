@@ -153,7 +153,7 @@ async tech(){
 async log(){
  const rows=await safe('crm_audit?select=*&order=at.desc&limit=200');
  const FN={status:'Статус',manager:'Менеджер',notes:'Заметки'};
- $('#m').innerHTML=`<h1>Журнал</h1><p class="mu">Кто и что менял в CRM. Изменения сайта через админку видны в <a href="https://github.com/fackyoujimmy/arahetnewsite/commits" target="_blank" rel="noopener">истории репозитория</a></p><div style="margin-top:14px">${tbl([{h:'Когда',f:r=>dt(r.at)},{h:'Кто',k:'actor'},{h:'Что',f:r=>r.action==='delete'?'Удалил заявку #'+esc(r.row_id):'Заявка #'+esc(r.row_id)+': '+Object.entries(r.changes||{}).map(([k,v])=>esc(FN[k]||k)+' '+(k==='status'?esc(ST[v.from]||v.from)+' → '+esc(ST[v.to]||v.to):'изменено')).join(', ')}],rows,{empty:'Изменений пока не было.'})}</div>`}
+ $('#m').innerHTML=`<h1>Журнал</h1><p class="mu">Кто и что менял в CRM. Изменения сайта через админку видны в <a href="https://github.com/githbtstnarek/arahetnewsite/commits" target="_blank" rel="noopener">истории репозитория</a></p><div style="margin-top:14px">${tbl([{h:'Когда',f:r=>dt(r.at)},{h:'Кто',k:'actor'},{h:'Что',f:r=>r.action==='delete'?'Удалил заявку #'+esc(r.row_id):'Заявка #'+esc(r.row_id)+': '+Object.entries(r.changes||{}).map(([k,v])=>esc(FN[k]||k)+' '+(k==='status'?esc(ST[v.from]||v.from)+' → '+esc(ST[v.to]||v.to):'изменено')).join(', ')}],rows,{empty:'Изменений пока не было.'})}</div>`}
 };
 function src(r){const u=r.utm||{};if(u.utm_source)return u.utm_source+(u.utm_medium?' / '+u.utm_medium:'');if(u.gclid)return'google / cpc';if(u.fbclid)return'facebook / social';if(!r.referrer)return'Прямой заход';try{return new URL(r.referrer).hostname.replace(/^www\./,'')}catch(e){return r.referrer}}
 async function lead(r){
