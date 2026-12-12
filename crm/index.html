@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Arahet CRM</title>
+<style>
+:root{--bg:#FBF8F4;--card:#fff;--ink:#26221F;--mu:#6E655D;--line:#E9E2DA;--fill:#F3EDE6;--acc:#F4A261;--link:#9C4A0C;--ok:#2E7D4F;--bad:#B3261E;--warn:#A8620A;--r:14px;font-family:Inter,"Noto Sans Armenian",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#171513;--card:#211E1B;--ink:#F2ECE6;--mu:#A79D93;--line:#35302B;--fill:#2A2622;--link:#F4A261}}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.45;-webkit-font-smoothing:antialiased}
+a{color:var(--link)}button,input,select,textarea{font:inherit;color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:16px;height:56px}.logo{font-weight:700;letter-spacing:-.01em}.logo span{color:var(--mu);font-weight:500}
+nav.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:0 0 10px}nav.tabs::-webkit-scrollbar{display:none}
+.tab{border:1px solid transparent;background:none;padding:7px 14px;border-radius:999px;white-space:nowrap;cursor:pointer;color:var(--mu)}
+.tab[aria-selected=true]{border-color:var(--ink);color:var(--ink)}
+.btn{border:1px solid var(--line);background:none;border-radius:999px;padding:8px 16px;cursor:pointer;white-space:nowrap}.btn:hover{border-color:var(--ink)}
+.btn.pri{border-color:var(--ink)}.sp{flex:1}
+main{padding:24px 0 80px}h1{font-size:28px;letter-spacing:-.02em;margin:0 0 4px}h2{font-size:19px;margin:28px 0 12px;letter-spacing:-.01em}
+.mu{color:var(--mu)}.sm{font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px;margin-top:18px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}.kpi b{display:block;font-size:26px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.kpi span{color:var(--mu);font-size:13px}
+.kpi small{display:block;font-size:12px;color:var(--mu);margin-top:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:860px){.g2{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:12px;color:var(--mu);font-weight:500}
+td.n,th.n{text-align:right}tr.click{cursor:pointer}tr.click:hover td{background:var(--fill)}
+.bar{height:6px;background:var(--fill);border-radius:3px;overflow:hidden;min-width:60px}.bar i{display:block;height:100%;background:var(--acc)}
+.pill{display:inline-block;font-size:12px;padding:2px 10px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+.st-new{border-color:var(--acc);color:var(--link)}.st-won{border-color:var(--ok);color:var(--ok)}.st-lost,.st-spam{color:var(--mu)}.st-in_work,.st-meeting{border-color:var(--ink)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+input.f,select.f,textarea.f{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:9px 12px;min-width:0}textarea.f{width:100%;min-height:90px}
+.empty{padding:28px;text-align:center;color:var(--mu)}
+.chart{display:flex;align-items:flex-end;gap:3px;height:120px;padding-top:8px}.chart div{flex:1;background:var(--acc);border-radius:3px 3px 0 0;min-height:2px;position:relative}
+.chart div:hover::after{content:attr(data-t);position:absolute;bottom:100%;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);font-size:12px;padding:3px 8px;border-radius:6px;white-space:nowrap;margin-bottom:4px}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}.up{background:var(--ok)}.down{background:var(--bad)}
+.err{color:var(--bad)}.ok{color:var(--ok)}
+/* login */
+.login{max-width:380px;margin:12vh auto;padding:28px}.login h1{margin-bottom:18px}.login .f{width:100%;margin-bottom:10px}
+/* drawer */
+.dr{position:fixed;inset:0;background:rgba(0,0,0,.35);display:none;z-index:10}.dr.on{display:block}
+.drb{position:absolute;right:0;top:0;bottom:0;width:min(520px,100%);background:var(--bg);overflow:auto;padding:22px;box-shadow:-10px 0 40px rgba(0,0,0,.15)}
+dl{display:grid;grid-template-columns:130px 1fr;gap:6px 12px;margin:14px 0}dt{color:var(--mu);font-size:13px}dd{margin:0;word-break:break-word}
+/* heatmap */
+.hm{position:relative;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.hm iframe{border:0;display:block;transform-origin:0 0;pointer-events:none}.hm canvas{position:absolute;left:0;top:0;pointer-events:none}
+@media(max-width:700px){
+ .w{padding:0 14px}h1{font-size:23px}.hide-m{display:none}
+ table.resp thead{display:none}table.resp tr{display:block;border-bottom:1px solid var(--line);padding:8px 0}table.resp td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 4px}
+ table.resp td::before{content:attr(data-l);color:var(--mu);font-size:13px}table.resp td.n{text-align:right}
+}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+'use strict';
+const SB='https://gjpzofjgrmqxtsppjdpo.supabase.co',KEY='sb_publishable_-eJR4l9VLD8qhDlb5PpOUA_tUVCrPh0';
+const SITE=location.href.replace(/crm\/.*$/,'');
+const $=s=>document.querySelector(s),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtN=n=>Number(n||0).toLocaleString('ru-RU'),dt=v=>v?new Date(v).toLocaleString('ru-RU',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):'—';
+const ST={new:'Новая',in_work:'В работе',meeting:'Встреча',won:'Договор',lost:'Отказ',spam:'Спам'};
+const EVN={session_start:'Начало визита',page_view_spa:'Просмотр страницы',view_item:'Просмотр товара',add_to_cart:'В корзину',lead_submit:'Заявка',click_phone:'Клик по телефону',click_whatsapp:'Клик WhatsApp',click_viber:'Клик Viber',click_telegram:'Клик Telegram',click_email:'Клик по почте',picker_done:'Подбор завершён',compare_open:'Сравнение',cta_request:'Кнопка «Заявка»',demo_click:'Тест-драйв',lang_switch:'Смена языка',messenger_menu:'Меню мессенджеров',explainer_open:'Открыл пояснение',exit_popup_show:'Окно при уходе',form_abandon:'Брошенная форма',form_start:'Начал заполнять форму',form_field:'Заполнил поле',web_vitals:'Скорость',js_error:'Ошибка JS',scroll_depth:'Прокрутка',click:'Клик',file_download:'Скачивание файла',begin_checkout:'Оформление'};
+let S=null;try{S=JSON.parse(localStorage.getItem('arahet-crm-s'))}catch(e){}
+async function auth(body,grant){const r=await fetch(SB+'/auth/v1/token?grant_type='+grant,{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify(body)});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error_description||j.msg||'Ошибка входа');S={t:j.access_token,rt:j.refresh_token,exp:Date.now()+(j.expires_in-60)*1000,email:j.user&&j.user.email};localStorage.setItem('arahet-crm-s',JSON.stringify(S));return S}
+async function api(path,opt={},retry=true){
+ if(S&&Date.now()>S.exp){try{await auth({refresh_token:S.rt},'refresh_token')}catch(e){logout();throw e}}
+ const r=await fetch(SB+'/rest/v1/'+path,Object.assign({},opt,{headers:Object.assign({apikey:KEY,Authorization:'Bearer '+(S?S.t:KEY),'Content-Type':'application/json'},opt.headers||{})}));
+ if(r.status===401&&retry&&S){try{await auth({refresh_token:S.rt},'refresh_token');return api(path,opt,false)}catch(e){logout();throw e}}
+ if(!r.ok){const t=await r.text();const e=new Error(t);e.status=r.status;throw e}
+ return r.status===204?null:r.json()}
+const safe=p=>api(p).catch(e=>{console.warn(p,e);return null});
+function logout(){S=null;localStorage.removeItem('arahet-crm-s');render()}
+
+function login(){ $('#root').innerHTML=`<form class="card login" id="lf"><h1>Arahet CRM</h1><p class="mu sm" style="margin-top:-10px">Заявки и аналитика сайта</p><input class="f" name="e" type="email" autocomplete="username" placeholder="Почта" required><input class="f" name="p" type="password" autocomplete="current-password" placeholder="Пароль" required><button class="btn pri" style="width:100%">Войти</button><p id="le" class="err sm" role="alert"></p></form>`;
+ $('#lf').onsubmit=async e=>{e.preventDefault();const f=e.target;$('#le').textContent='';try{await auth({email:f.e.value.trim(),password:f.p.value},'password');render()}catch(x){$('#le').textContent=x.message==='Invalid login credentials'?'Неверная почта или пароль':x.message}}}
+
+const TABS=[['dash','Дашборд'],['leads','Заявки'],['products','Товары'],['sources','Источники'],['ux','Поведение'],['tech','Техника'],['log','Журнал']];
+let TAB=(location.hash.slice(1)||'dash');
+function render(){ if(!S)return login();
+ if(!TABS.some(t=>t[0]===TAB))TAB='dash';
+ $('#root').innerHTML=`<header><div class="w"><div class="top"><div class="logo">Arahet <span>CRM</span></div><div class="sp"></div><a class="btn hide-m" href="${esc(SITE)}" target="_blank" rel="noopener">Сайт</a><button class="btn" id="lo">Выйти</button></div><nav class="tabs" role="tablist">${TABS.map(([k,n])=>`<button class="tab" role="tab" aria-selected="${k===TAB}" data-t="${k}">${n}</button>`).join('')}</nav></div></header><main class="w" id="m"><p class="mu">Загружаю…</p></main><div class="dr" id="dr"><div class="drb" id="drb"></div></div>`;
+ $('#lo').onclick=logout;document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{TAB=b.dataset.t;history.replaceState(null,'','#'+TAB);render()});
+ $('#dr').onclick=e=>{if(e.target.id==='dr')$('#dr').classList.remove('on')};
+ PAGES[TAB]().catch(e=>{$('#m').innerHTML=`<p class="err">Не удалось загрузить данные: ${esc(e.message).slice(0,300)}</p>`})}
+const tbl=(cols,rows,opt={})=>rows&&rows.length?`<div class="card" style="padding:4px 8px;overflow-x:auto"><table class="resp"><thead><tr>${cols.map(c=>`<th class="${c.n?'n':''}">${c.h}</th>`).join('')}</tr></thead><tbody>${rows.map((r,i)=>`<tr ${opt.click?`class="click" data-i="${i}"`:''}>${cols.map(c=>`<td class="${c.n?'n':''}" data-l="${esc(c.h)}">${c.f?c.f(r):esc(r[c.k]??'—')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`:`<div class="card empty">${opt.empty||'Пока нет данных. Они появятся, когда посетители начнут заходить на сайт.'}</div>`;
+const bar=(v,max)=>`<div class="bar"><i style="width:${max?Math.round(v/max*100):0}%"></i></div>`;
+const kpi=(n,l,s)=>`<div class="kpi"><b>${n}</b><span>${l}</span>${s?`<small>${s}</small>`:''}</div>`;
+
+const PAGES={
+async dash(){
+ const since=new Date(Date.now()-29*864e5).toISOString().slice(0,10);
+ const [d,leads,up,prod]=await Promise.all([safe(`crm_daily?day=gte.${since}&order=day`),safe('crm_leads?select=id,status,created_at&order=created_at.desc&limit=1000'),safe('crm_uptime?select=ok,ms,checked_at&order=checked_at.desc&limit=288'),safe('crm_products?select=item_name,views&order=views.desc&limit=5')]);
+ const sum=k=>(d||[]).reduce((a,r)=>a+(r[k]||0),0),today=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Yerevan'}),td=(d||[]).find(r=>r.day===today)||{};
+ const nw=(leads||[]).filter(l=>l.status==='new').length,won=(leads||[]).filter(l=>l.status==='won').length;
+ const upPct=up&&up.length?Math.round(up.filter(u=>u.ok).length/up.length*1000)/10:null,last=up&&up[0];
+ const sess=sum('sessions'),lds=sum('leads');
+ const days=[];for(let i=29;i>=0;i--){const k=new Date(Date.now()-i*864e5).toLocaleDateString('sv-SE',{timeZone:'Asia/Yerevan'});days.push((d||[]).find(r=>r.day===k)||{day:k})}
+ const mx=Math.max(1,...days.map(r=>r.sessions||0));
+ $('#m').innerHTML=`<h1>Дашборд</h1><p class="mu">За последние 30 дней, время ереванское</p>
+ <div class="kpis">${kpi(fmtN(td.sessions),'Визитов сегодня',fmtN(td.visitors)+' посетителей')}${kpi(fmtN(sess),'Визитов за 30 дней',fmtN(sum('visitors'))+' посетителей')}${kpi(fmtN(lds),'Заявок за 30 дней',sess?'Конверсия '+(lds/sess*100).toFixed(1)+'%':'')}${kpi(fmtN(nw),'Новых заявок','ждут ответа')}${kpi(fmtN(sum('item_views')),'Просмотров товаров',fmtN(sum('add_to_cart'))+' добавлений в корзину')}${kpi(fmtN(sum('contact_clicks')),'Кликов по контактам','телефон и мессенджеры')}${kpi(upPct===null?'—':upPct+'%','Сайт доступен',last?(last.ok?'<span class="ok">● работает</span>':'<span class="err">● не отвечает</span>')+' · '+dt(last.checked_at):'проверка каждые 5 минут')}${kpi(fmtN(won),'Договоров','статус «Договор»')}</div>
+ <h2>Визиты по дням</h2><div class="card"><div class="chart">${days.map(r=>`<div style="height:${(r.sessions||0)/mx*100}%" data-t="${r.day.slice(5)}: ${r.sessions||0} визитов, ${r.leads||0} заявок"></div>`).join('')}</div><div class="row sm mu" style="justify-content:space-between;margin-top:6px"><span>${days[0].day.slice(5)}</span><span>${days[29].day.slice(5)}</span></div></div>
+ <div class="g2"><div><h2>Популярные товары</h2>${tbl([{h:'Товар',k:'item_name'},{h:'Просмотров',k:'views',n:1}],prod)}</div><div><h2>Последние заявки</h2>${tbl([{h:'Когда',f:r=>dt(r.created_at)},{h:'Статус',f:r=>`<span class="pill st-${r.status}">${ST[r.status]}</span>`}],(leads||[]).slice(0,5),{empty:'Заявок пока нет'})}</div></div>`},
+
+async leads(){
+ const q=sessionStorage.getItem('crm-lf')||'';
+ const rows=await api('crm_leads?select=*&order=created_at.desc&limit=500'+(q?'&status=eq.'+q:''));
+ $('#m').innerHTML=`<h1>Заявки</h1><div class="row" style="margin:14px 0"><select class="f" id="lf">${['',...Object.keys(ST)].map(k=>`<option value="${k}" ${k===q?'selected':''}>${k?ST[k]:'Все статусы'}</option>`).join('')}</select><input class="f" id="ls" placeholder="Поиск по имени, телефону, компании" style="flex:1;min-width:200px"><button class="btn" id="lx">Скачать CSV</button></div><div id="lt"></div>`;
+ const draw=()=>{const s=$('#ls').value.toLowerCase(),f=rows.filter(r=>!s||[r.name,r.phone,r.company,r.interest].join(' ').toLowerCase().includes(s));
+  $('#lt').innerHTML=tbl([{h:'Когда',f:r=>dt(r.created_at)},{h:'Имя',k:'name'},{h:'Телефон',f:r=>`<a href="tel:${esc(r.phone)}" onclick="event.stopPropagation()">${esc(r.phone)}</a>`},{h:'Интерес',k:'interest'},{h:'Источник',f:r=>esc(src(r))},{h:'Статус',f:r=>`<span class="pill st-${r.status}">${ST[r.status]}</span>`}],f,{click:1,empty:'Заявок пока нет. Как только кто-то отправит форму на сайте, она появится здесь.'});
+  document.querySelectorAll('#lt tr.click').forEach(t=>t.onclick=()=>lead(f[t.dataset.i]))};
+ $('#lf').onchange=e=>{sessionStorage.setItem('crm-lf',e.target.value);render()};$('#ls').oninput=draw;draw();
+ $('#lx').onclick=()=>{const ks=['created_at','status','name','phone','email','company','address','place_type','people','interest','message','lead_source','page','referrer','utm','lang','manager','notes'];const csv='﻿'+[ks.join(';'),...rows.map(r=>ks.map(k=>'"'+String(k==='utm'?JSON.stringify(r[k]||''):r[k]??'').replace(/"/g,'""')+'"').join(';'))].join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='arahet-leads.csv';a.click()}},
+
+async products(){
+ const rows=await api('crm_products?select=*&order=views.desc&limit=300');const mx=Math.max(1,...(rows||[]).map(r=>r.views));
+ $('#m').innerHTML=`<h1>Товары</h1><p class="mu">Сколько раз открывали карточку каждого товара</p><div style="margin-top:14px">${tbl([{h:'Товар',f:r=>esc(r.item_name||r.item_id)+`<div class="sm mu">${esc(r.item_category||'')}</div>`},{h:'Просмотров',k:'views',n:1},{h:'',f:r=>bar(r.views,mx)},{h:'За 7 дней',k:'views_7d',n:1},{h:'Людей',k:'visitors',n:1},{h:'В корзину',k:'add_to_cart',n:1},{h:'Последний',f:r=>dt(r.last_at)}],rows)}</div>`},
+
+async sources(){
+ const [rows,leads,ev]=await Promise.all([api('crm_sources?select=*&order=sessions.desc'),safe('crm_leads?select=referrer,utm,status&limit=2000'),safe('crm_sessions?select=device,lang&order=started_at.desc&limit=2000')]);
+ const mx=Math.max(1,...(rows||[]).map(r=>r.sessions));
+ const dev={},lg={};(ev||[]).forEach(s=>{dev[s.device||'—']=(dev[s.device||'—']||0)+1;lg[s.lang||'—']=(lg[s.lang||'—']||0)+1});
+ const DV={phone:'Телефон',tablet:'Планшет',desktop:'Компьютер'};
+ const won={};(leads||[]).forEach(l=>{const k=src(l);won[k]=won[k]||{l:0,w:0};won[k].l++;if(l.status==='won')won[k].w++});
+ $('#m').innerHTML=`<h1>Источники</h1><p class="mu">Откуда приходят посетители: поисковики, соцсети, реклама (UTM-метки), прямые заходы</p><div style="margin-top:14px">${tbl([{h:'Источник',k:'source'},{h:'Визитов',k:'sessions',n:1},{h:'',f:r=>bar(r.sessions,mx)},{h:'Людей',k:'visitors',n:1},{h:'Заявок',k:'leads',n:1},{h:'Конверсия',n:1,f:r=>r.sessions?(r.leads/r.sessions*100).toFixed(1)+'%':'—'},{h:'Договоров',n:1,f:r=>won[r.source]?won[r.source].w:0}],rows)}</div>
+ <div class="g2"><div><h2>Устройства</h2>${tbl([{h:'Устройство',f:r=>DV[r[0]]||esc(r[0])},{h:'Визитов',n:1,f:r=>fmtN(r[1])}],Object.entries(dev).sort((a,b)=>b[1]-a[1]))}</div><div><h2>Языки сайта</h2>${tbl([{h:'Язык',f:r=>({ru:'Русский',hy:'Армянский',en:'Английский'})[r[0]]||esc(r[0])},{h:'Визитов',n:1,f:r=>fmtN(r[1])}],Object.entries(lg).sort((a,b)=>b[1]-a[1]))}</div></div>`},
+
+async ux(){
+ const [pages,drop,evs]=await Promise.all([safe('crm_pages?select=*&order=views.desc.nullslast&limit=60'),safe('crm_form_dropoff?select=*&order=abandons.desc'),safe('crm_events_summary?select=*&order=total.desc')]);
+ $('#m').innerHTML=`<h1>Поведение</h1><p class="mu">Что делают посетители, где бросают формы и куда кликают</p>
+ <h2>Действия на сайте</h2>${tbl([{h:'Действие',f:r=>esc(EVN[r.event]||r.event)},{h:'Всего',k:'total',n:1},{h:'За 7 дней',k:'last_7d',n:1},{h:'Визитов',k:'sessions',n:1},{h:'Последнее',f:r=>dt(r.last_at)}],evs)}
+ <h2>Брошенные формы</h2><p class="mu sm">На каком поле посетитель остановился и ушёл, не отправив заявку</p>${tbl([{h:'Форма',k:'form'},{h:'Последнее поле',f:r=>esc(({n:'Имя',p:'Телефон',c:'Компания',a:'Адрес',t:'Тип места',v:'Людей в день',i:'Интерес',ok:'Согласие'})[r.last_field]||r.last_field||'—')},{h:'Раз',k:'abandons',n:1}],drop,{empty:'Брошенных форм пока нет.'})}
+ <h2>Страницы</h2>${tbl([{h:'Страница',k:'page'},{h:'Просмотров',k:'views',n:1},{h:'Визитов',k:'sessions',n:1},{h:'Прокрутка',n:1,f:r=>r.avg_scroll!=null?r.avg_scroll+'%':'—'},{h:'Брошено форм',k:'abandons',n:1}],pages)}
+ <h2>Тепловые карты и записи визитов</h2><div class="card"><p style="margin:0">Куда кликают и как ведут себя посетители, показывает Microsoft Clarity: там есть тепловые карты и видеозаписи визитов.</p><div class="row" style="margin-top:10px"><a class="btn" href="https://clarity.microsoft.com/projects" target="_blank" rel="noopener">Открыть Clarity</a></div></div>`;},
+
+async tech(){
+ const [up,vit,errs,set]=await Promise.all([safe('crm_uptime?select=*&order=checked_at.desc&limit=2016'),safe('crm_vitals?select=*'),safe('crm_errors?select=*&order=last_at.desc&limit=50'),safe('crm_settings?select=*')]);
+ const day=(up||[]).filter(u=>Date.parse(u.checked_at)>Date.now()-864e5),wk=up||[];
+ const pct=a=>a.length?(a.filter(u=>u.ok).length/a.length*100).toFixed(2)+'%':'—';
+ const okMs=day.filter(u=>u.ok&&u.ms!=null).map(u=>u.ms).sort((a,b)=>a-b);
+ const VN={LCP:['Загрузка главного блока',2.5,4,'с'],INP:['Отклик на нажатие',200,500,'мс'],CLS:['Сдвиги вёрстки',.1,.25,''],FCP:['Первая отрисовка',1.8,3,'с'],TTFB:['Ответ сервера',.8,1.8,'с']};
+ const grade=r=>{const v=VN[r.metric];if(!v)return'';const x=+r.p75;return x<=v[1]?'<span class="ok">хорошо</span>':x<=v[2]?'<span style="color:var(--warn)">терпимо</span>':'<span class="err">плохо</span>'};
+ const dom=((set||[]).find(s=>s.key==='domain')||{}).value||{},urls=((set||[]).find(s=>s.key==='monitor_urls')||{}).value||[];
+ const dleft=dom.expires?Math.round((Date.parse(dom.expires)-Date.now())/864e5):null;
+ $('#m').innerHTML=`<h1>Техника</h1><p class="mu">Доступность, скорость и ошибки сайта</p>
+ <div class="kpis">${kpi(pct(day),'Доступность за сутки')}${kpi(pct(wk),'За неделю')}${kpi(okMs.length?okMs[Math.floor(okMs.length/2)]+' мс':'—','Время ответа (медиана)')}${kpi(dleft==null?'—':dleft+' дн.','До продления домена',dom.name?esc(dom.name):'домен ещё не подключён')}</div>
+ <h2>Проверки доступности</h2><p class="mu sm">Каждые 5 минут: ${urls.map(esc).join(', ')||'адрес не задан'}</p>${tbl([{h:'Когда',f:r=>dt(r.checked_at)},{h:'Статус',f:r=>`<span class="dot ${r.ok?'up':'down'}"></span>${r.ok?'работает':'не отвечает'}`},{h:'Код',k:'status',n:1},{h:'мс',k:'ms',n:1},{h:'Ошибка',k:'error'}],(up||[]).slice(0,12),{empty:'Проверок ещё не было.'})}
+ <h2>Скорость у посетителей</h2><p class="mu sm">Core Web Vitals, 75-й перцентиль за 30 дней. Именно эти цифры учитывает Google</p>${tbl([{h:'Показатель',f:r=>esc((VN[r.metric]||[r.metric])[0])+` <span class="sm mu">${esc(r.metric)}</span>`},{h:'Устройство',f:r=>({phone:'Телефон',tablet:'Планшет',desktop:'Компьютер'})[r.device]||esc(r.device)},{h:'Значение',n:1,f:r=>esc(r.p75)+' '+((VN[r.metric]||[])[3]||'')},{h:'Оценка',f:grade},{h:'Замеров',k:'samples',n:1}],vit,{empty:'Замеров скорости пока нет.'})}
+ <h2>Ошибки в коде сайта</h2>${tbl([{h:'Ошибка',f:r=>`<code class="sm">${esc(r.message)}</code><div class="sm mu">${esc(r.source||'')}</div>`},{h:'Раз',k:'times',n:1},{h:'Визитов',k:'sessions',n:1},{h:'Последняя',f:r=>dt(r.last_at)}],errs,{empty:'Ошибок не зафиксировано.'})}`},
+
+async log(){
+ const rows=await safe('crm_audit?select=*&order=at.desc&limit=200');
+ const FN={status:'Статус',manager:'Менеджер',notes:'Заметки'};
+ $('#m').innerHTML=`<h1>Журнал</h1><p class="mu">Кто и что менял в CRM. Изменения сайта через админку видны в <a href="https://github.com/githbtstnarek/arahetnewsite/commits" target="_blank" rel="noopener">истории репозитория</a></p><div style="margin-top:14px">${tbl([{h:'Когда',f:r=>dt(r.at)},{h:'Кто',k:'actor'},{h:'Что',f:r=>r.action==='delete'?'Удалил заявку #'+esc(r.row_id):'Заявка #'+esc(r.row_id)+': '+Object.entries(r.changes||{}).map(([k,v])=>esc(FN[k]||k)+' '+(k==='status'?esc(ST[v.from]||v.from)+' → '+esc(ST[v.to]||v.to):'изменено')).join(', ')}],rows,{empty:'Изменений пока не было.'})}</div>`}
+};
+function src(r){const u=r.utm||{};if(u.utm_source)return u.utm_source+(u.utm_medium?' / '+u.utm_medium:'');if(u.gclid)return'google / cpc';if(u.fbclid)return'facebook / social';if(!r.referrer)return'Прямой заход';try{return new URL(r.referrer).hostname.replace(/^www\./,'')}catch(e){return r.referrer}}
+async function lead(r){
+ const evs=r.session_id?await safe(`crm_events?select=event,created_at,item_name,page&visitor_id=eq.${encodeURIComponent(r.visitor_id||'-')}&order=created_at.desc&limit=60`):null;
+ const u=r.utm||{};
+ $('#drb').innerHTML=`<div class="row"><h1 style="flex:1">${esc(r.name)}</h1><button class="btn" id="dx">Закрыть</button></div><p class="mu">Заявка #${r.id} · ${dt(r.created_at)}</p>
+ <div class="row"><a class="btn pri" href="tel:${esc(r.phone)}">Позвонить ${esc(r.phone)}</a><a class="btn" href="https://wa.me/${esc(String(r.phone).replace(/\D/g,''))}" target="_blank" rel="noopener">WhatsApp</a></div>
+ <dl>${[['Компания',r.company],['Адрес',r.address],['Тип места',r.place_type],['Людей в день',r.people],['Интерес',r.interest],['Сообщение',r.message],['С какой страницы',r.lead_source],['Источник',src(r)],['Кампания',u.utm_campaign],['Язык',r.lang],['Обновлено',dt(r.updated_at)]].filter(x=>x[1]).map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl>
+ <label class="sm mu">Статус</label><div class="row" style="margin:6px 0 12px">${Object.entries(ST).map(([k,n])=>`<button class="btn ${k===r.status?'pri':''}" data-s="${k}">${n}</button>`).join('')}</div>
+ <label class="sm mu">Менеджер</label><input class="f" id="dm" value="${esc(r.manager||'')}" style="width:100%;margin:6px 0 12px">
+ <label class="sm mu">Заметки</label><textarea class="f" id="dn" style="margin-top:6px">${esc(r.notes||'')}</textarea>
+ <div class="row" style="margin-top:10px"><button class="btn pri" id="dsv">Сохранить</button><span id="dmsg" class="sm"></span></div>
+ <h2>Что смотрел на сайте</h2>${evs&&evs.length?`<div class="card" style="padding:4px 12px">${evs.map(e=>`<div class="row sm" style="padding:6px 0;border-bottom:1px solid var(--line)"><span class="mu" style="width:96px">${dt(e.created_at)}</span><span style="flex:1">${esc(EVN[e.event]||e.event)}${e.item_name?': <b>'+esc(e.item_name)+'</b>':e.event==='page_view_spa'?': '+esc(e.page):''}</span></div>`).join('')}</div>`:'<p class="mu sm">Нет данных о визите.</p>'}`;
+ $('#dr').classList.add('on');$('#dx').onclick=()=>$('#dr').classList.remove('on');
+ let st=r.status;document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{st=b.dataset.s;document.querySelectorAll('[data-s]').forEach(x=>x.classList.toggle('pri',x===b))});
+ $('#dsv').onclick=async()=>{$('#dmsg').textContent='Сохраняю…';try{await api('crm_leads?id=eq.'+r.id,{method:'PATCH',headers:{Prefer:'return=minimal'},body:JSON.stringify({status:st,manager:$('#dm').value.trim()||null,notes:$('#dn').value.trim()||null})});Object.assign(r,{status:st,manager:$('#dm').value.trim()||null,notes:$('#dn').value.trim()||null});$('#dmsg').innerHTML='<span class="ok">Сохранено</span>';if(TAB==='leads')setTimeout(()=>{$('#dr').classList.remove('on');PAGES.leads()},600)}catch(e){$('#dmsg').innerHTML='<span class="err">Не сохранилось: '+esc(e.message).slice(0,120)+'</span>'}}}
+render();
+</script>
+</body>
+</html>
